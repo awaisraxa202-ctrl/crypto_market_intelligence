@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 4729.215471197798,
+  "cash": 5697.769993078427,
   "positions": {
     "ETH": {
       "asset": "ETH",
@@ -70,24 +70,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "DOGE@4h": {
-      "asset": "DOGE",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 17045.51327046886,
-      "avg_entry": 0.057642,
-      "opened": "2026-11-29T14:40:41.584280",
-      "tranches": 1,
-      "last_tranche_notional": 982.5374759363659,
-      "stop_loss": 0.058299,
-      "take_profit_1": 0.0563,
-      "take_profit_2": 0.0563,
-      "risk_distance": 0.0006569999999999979,
-      "entry_conviction": 0.47,
-      "expected_hours": 7,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     },
     "SOL@4h": {
       "asset": "SOL",
@@ -6024,13 +6006,26 @@
       "opened": "2026-11-29T05:03:32.926146",
       "closed": "2026-11-29T13:30:53.287121",
       "holding_days": 0
+    },
+    {
+      "asset": "DOGE",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 0.057642,
+      "exit_price": 0.058346,
+      "qty": 17045.51327047,
+      "tranches": 1,
+      "pnl": -11.99,
+      "return_pct": -1.22,
+      "opened": "2026-11-29T14:40:41.584280",
+      "closed": "2026-11-29T18:30:49.426167",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-01T17:03:47.974167",
-      "equity": 8480.68
-    },
     {
       "ts": "2026-11-01T17:19:49.557414",
       "equity": 8478.53
@@ -8026,6 +8021,10 @@
     {
       "ts": "2026-11-29T17:04:00.625207",
       "equity": 9295.7
+    },
+    {
+      "ts": "2026-11-29T18:30:49.445895",
+      "equity": 9297.17
     }
   ],
   "stats": {
@@ -8041,32 +8040,34 @@
         "avg_holding_days": 7.7
       },
       "INTRADAY_4H": {
-        "closed": 325,
+        "closed": 326,
         "wins": 160,
-        "losses": 165,
-        "win_rate": 49.2,
-        "profit_factor": 1.28,
-        "net_pnl": 401.35,
-        "open": 2,
+        "losses": 166,
+        "win_rate": 49.1,
+        "profit_factor": 1.27,
+        "net_pnl": 389.36,
+        "open": 1,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9295.7,
-    "cash": 4729.22,
-    "open_positions": 6,
-    "total_return_pct": -7.04,
-    "closed_trades": 344,
+    "equity": 9297.17,
+    "cash": 5697.77,
+    "open_positions": 5,
+    "total_return_pct": -7.03,
+    "closed_trades": 345,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
     "wins": 168,
-    "losses": 176,
-    "win_rate": 48.8,
-    "win_rate_basis": "168W/176L from 344 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 1.04,
+    "losses": 177,
+    "win_rate": 48.7,
+    "win_rate_basis": "168W/177L from 345 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.03,
     "avg_win": 15.05,
-    "avg_loss": -13.84,
+    "avg_loss": -13.83,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "DOGE@4h stopped out between full runs (-11.99)"
+    ]
   }
 }
