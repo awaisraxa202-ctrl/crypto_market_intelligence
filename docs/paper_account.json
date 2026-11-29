@@ -1,25 +1,8 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 4533.5615662379905,
+  "cash": 5407.4691639900275,
   "positions": {
-    "ADA": {
-      "asset": "ADA",
-      "trade_type": "SWING_DAILY",
-      "side": "SHORT",
-      "qty": 4720.603215819027,
-      "avg_entry": 0.165,
-      "opened": "2026-11-14T03:03:22.448838",
-      "tranches": 1,
-      "last_tranche_notional": 778.8995306101395,
-      "stop_loss": 0.185109,
-      "take_profit_1": 0.124783,
-      "take_profit_2": 0.0845657,
-      "risk_distance": 0.020108999999999988,
-      "entry_conviction": 0.38,
-      "expected_hours": 120,
-      "tp1_hit": false
-    },
     "ETH": {
       "asset": "ETH",
       "trade_type": "SWING_DAILY",
@@ -5973,13 +5956,26 @@
       "opened": "2026-11-28T09:04:18.137037",
       "closed": "2026-11-29T00:15:52.770256",
       "holding_days": 0
+    },
+    {
+      "asset": "ADA",
+      "trade_type": "SWING_DAILY",
+      "side": "SHORT",
+      "reason": "TIME_EXIT",
+      "successful": false,
+      "profitable": true,
+      "entry_price": 0.165,
+      "exit_price": 0.144585,
+      "qty": 4720.60321582,
+      "tranches": 1,
+      "pnl": 96.37,
+      "return_pct": 12.37,
+      "opened": "2026-11-14T03:03:22.448838",
+      "closed": "2026-11-29T03:06:19.783960",
+      "holding_days": 15
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-01T01:03:15.838578",
-      "equity": 8489.28
-    },
     {
       "ts": "2026-11-01T02:48:06.097035",
       "equity": 8474.75
@@ -7975,19 +7971,23 @@
     {
       "ts": "2026-11-29T03:03:20.470374",
       "equity": 9027.21
+    },
+    {
+      "ts": "2026-11-29T03:06:35.575913",
+      "equity": 9221.01
     }
   ],
   "stats": {
     "by_type": {
       "SWING_DAILY": {
-        "closed": 18,
-        "wins": 7,
+        "closed": 19,
+        "wins": 8,
         "losses": 11,
-        "win_rate": 38.9,
-        "profit_factor": 0.59,
-        "net_pnl": -404.9,
-        "open": 5,
-        "avg_holding_days": 7.3
+        "win_rate": 42.1,
+        "profit_factor": 0.69,
+        "net_pnl": -308.53,
+        "open": 4,
+        "avg_holding_days": 7.7
       },
       "INTRADAY_4H": {
         "closed": 322,
@@ -8000,22 +8000,24 @@
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9027.21,
-    "cash": 4533.56,
-    "open_positions": 7,
-    "total_return_pct": -9.73,
-    "closed_trades": 340,
+    "equity": 9221.01,
+    "cash": 5407.47,
+    "open_positions": 6,
+    "total_return_pct": -7.79,
+    "closed_trades": 341,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
-    "wins": 165,
+    "wins": 166,
     "losses": 175,
-    "win_rate": 48.5,
-    "win_rate_basis": "165W/175L from 340 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 0.99,
-    "avg_win": 14.62,
+    "win_rate": 48.7,
+    "win_rate_basis": "166W/175L from 341 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.03,
+    "avg_win": 15.11,
     "avg_loss": -13.86,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "ADA time-exited between full runs after 360h (+96.37)"
+    ]
   }
 }
