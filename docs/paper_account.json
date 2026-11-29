@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 4973.247125642357,
+  "cash": 6576.033149719416,
   "positions": {
     "ETH": {
       "asset": "ETH",
@@ -70,42 +70,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "SOL@4h": {
-      "asset": "SOL",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 11.60336474361543,
-      "avg_entry": 71.95,
-      "opened": "2026-11-29T14:40:41.584299",
-      "tranches": 1,
-      "last_tranche_notional": 834.8620933031302,
-      "stop_loss": 72.930923,
-      "take_profit_1": 70.05,
-      "take_profit_2": 70.05,
-      "risk_distance": 0.9809230000000042,
-      "entry_conviction": 0.44,
-      "expected_hours": 9,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
-    },
-    "DOGE@4h": {
-      "asset": "DOGE",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 12474.178924846885,
-      "avg_entry": 0.058217,
-      "opened": "2026-11-29T19:03:40.665773",
-      "tranches": 1,
-      "last_tranche_notional": 726.209274467811,
-      "stop_loss": 0.059098,
-      "take_profit_1": 0.0563,
-      "take_profit_2": 0.0563,
-      "risk_distance": 0.0008809999999999998,
-      "entry_conviction": 0.45,
-      "expected_hours": 11,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     }
   },
   "closed_trades": [
@@ -6058,13 +6022,43 @@
       "opened": "2026-11-29T19:03:40.665759",
       "closed": "2026-11-29T21:04:02.273004",
       "holding_days": 0
+    },
+    {
+      "asset": "SOL",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "TAKE_PROFIT_2",
+      "successful": true,
+      "profitable": true,
+      "entry_price": 71.95,
+      "exit_price": 70.10604,
+      "qty": 11.60336474,
+      "tranches": 1,
+      "pnl": 21.4,
+      "return_pct": 2.56,
+      "opened": "2026-11-29T14:40:41.584299",
+      "closed": "2026-11-29T23:15:41.380674",
+      "holding_days": 0
+    },
+    {
+      "asset": "DOGE",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "TAKE_PROFIT_2",
+      "successful": true,
+      "profitable": true,
+      "entry_price": 0.058217,
+      "exit_price": 0.056345,
+      "qty": 12474.17892485,
+      "tranches": 1,
+      "pnl": 23.35,
+      "return_pct": 3.22,
+      "opened": "2026-11-29T19:03:40.665773",
+      "closed": "2026-11-29T23:15:41.407276",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-01T21:03:56.579347",
-      "equity": 8522.9
-    },
     {
       "ts": "2026-11-01T21:27:26.105652",
       "equity": 8520.79
@@ -8060,6 +8054,10 @@
     {
       "ts": "2026-11-29T23:03:56.036025",
       "equity": 9181.74
+    },
+    {
+      "ts": "2026-11-29T23:15:41.425568",
+      "equity": 9244.53
     }
   ],
   "stats": {
@@ -8075,32 +8073,35 @@
         "avg_holding_days": 7.7
       },
       "INTRADAY_4H": {
-        "closed": 327,
-        "wins": 161,
+        "closed": 329,
+        "wins": 163,
         "losses": 166,
-        "win_rate": 49.2,
-        "profit_factor": 1.27,
-        "net_pnl": 395.9,
-        "open": 2,
+        "win_rate": 49.5,
+        "profit_factor": 1.3,
+        "net_pnl": 440.65,
+        "open": 0,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9181.74,
-    "cash": 4973.25,
-    "open_positions": 6,
-    "total_return_pct": -8.18,
-    "closed_trades": 346,
+    "equity": 9244.53,
+    "cash": 6576.03,
+    "open_positions": 4,
+    "total_return_pct": -7.55,
+    "closed_trades": 348,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
-    "wins": 169,
+    "wins": 171,
     "losses": 177,
-    "win_rate": 48.8,
-    "win_rate_basis": "169W/177L from 346 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 1.04,
-    "avg_win": 15.0,
+    "win_rate": 49.1,
+    "win_rate_basis": "171W/177L from 348 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.05,
+    "avg_win": 15.09,
     "avg_loss": -13.83,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "SOL@4h TP2 hit between full runs \u2014 closed (+21.40)",
+      "DOGE@4h TP2 hit between full runs \u2014 closed (+23.35)"
+    ]
   }
 }
