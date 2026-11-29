@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-29T04:11:09.102620",
-  "imbalance": 0.434,
+  "timestamp": "2026-11-29T05:06:10.432925",
+  "imbalance": 0.735,
   "regime": {
     "regime": "UNKNOWN_UNCERTAINTY",
     "description": "Trade policy uncertainty unavailable \u2014 regime not determined",
@@ -15,31 +15,31 @@
   },
   "ml_signal": {
     "bilstm_score": 0.7,
-    "cnn_score": 0.5,
-    "ensemble_score": 0.6,
+    "cnn_score": 0.802,
+    "ensemble_score": 0.751,
     "action": "BUY",
-    "confidence": 0.6,
+    "confidence": 0.751,
     "trade_qualified": true
   },
   "big_trade": {
-    "position_size": 0.1519,
-    "risk_pct": 3.6,
-    "target_movement": 2370.124,
+    "position_size": 0.1582,
+    "risk_pct": 3.75,
+    "target_movement": 2370.5,
     "trade_type": "BIG"
   },
   "small_trade": {
-    "position_size": 0.135,
-    "risk_pct": 0.8,
-    "target_movement": 592.531,
+    "position_size": 0.1477,
+    "risk_pct": 0.88,
+    "target_movement": 592.625,
     "trade_type": "SMALL"
   },
   "explanation": {
     "asset": "BTC",
     "signal": "BUY",
-    "confidence": 0.6,
+    "confidence": 0.751,
     "summary": "HOLD BTC \u2014 Mixed signals. Wait for clarity.",
     "factors": [
-      "\u274c order_book: Order book data unavailable",
+      "\u2705 order_book: Bullish order book imbalance",
       "\u274c onchain: NVT ratio normal",
       "\u2705 sentiment: Fear & Greed in buy zone"
     ],
@@ -47,7 +47,7 @@
     "historical_trades": [
       {
         "date": "2026-06-11",
-        "similarity": 97.5,
+        "similarity": 97.6,
         "future_5d_return": 3.24,
         "rsi": 24.9,
         "price_vs_sma50": -0.1495
@@ -61,38 +61,31 @@
       },
       {
         "date": "2026-06-13",
-        "similarity": 96.7,
+        "similarity": 96.9,
         "future_5d_return": -2.36,
         "rsi": 26.8,
         "price_vs_sma50": -0.1316
       },
       {
         "date": "2026-11-22",
-        "similarity": 96.1,
+        "similarity": 96.0,
         "future_5d_return": -2.14,
         "rsi": 19.6,
         "price_vs_sma50": -0.2021
       },
       {
         "date": "2026-06-29",
-        "similarity": 96.0,
+        "similarity": 95.9,
         "future_5d_return": 4.87,
         "rsi": 25.0,
         "price_vs_sma50": -0.1277
       },
       {
         "date": "2026-11-23",
-        "similarity": 96.0,
+        "similarity": 95.9,
         "future_5d_return": -3.09,
         "rsi": 17.9,
         "price_vs_sma50": -0.1963
-      },
-      {
-        "date": "2026-11-16",
-        "similarity": 95.8,
-        "future_5d_return": -7.29,
-        "rsi": 24.5,
-        "price_vs_sma50": -0.1834
       },
       {
         "date": "2026-11-17",
@@ -102,11 +95,11 @@
         "price_vs_sma50": -0.1787
       },
       {
-        "date": "2026-11-24",
-        "similarity": 95.4,
-        "future_5d_return": -0.82,
-        "rsi": 17.9,
-        "price_vs_sma50": -0.2102
+        "date": "2026-11-16",
+        "similarity": 95.7,
+        "future_5d_return": -7.29,
+        "rsi": 24.5,
+        "price_vs_sma50": -0.1834
       },
       {
         "date": "2026-06-28",
@@ -114,6 +107,13 @@
         "future_5d_return": 5.14,
         "rsi": 24.4,
         "price_vs_sma50": -0.1429
+      },
+      {
+        "date": "2026-11-24",
+        "similarity": 95.2,
+        "future_5d_return": -0.67,
+        "rsi": 17.9,
+        "price_vs_sma50": -0.2102
       }
     ],
     "risk_warning": "\u2705 Moderate confidence. Standard position size recommended.",
@@ -123,7 +123,7 @@
   "narrative": {
     "date": "November 29, 2026",
     "macro": "Macro Regime: UNKNOWN_UNCERTAINTY \u2014 Trade policy uncertainty unavailable \u2014 regime not determined",
-    "technicals": "Order book shows bearish imbalance. More sell orders than buy orders.",
+    "technicals": "Order book shows bullish imbalance. More buy orders than sell orders.",
     "sentiment": "Extreme Fear \u2014 Contrarian buying opportunity.",
     "upcoming_events": "Next event: Jobs Report on 2026-12-04 (Impact: MEDIUM)",
     "trader_comment": "Market is in a consolidation phase. Watch for breakout."
@@ -187,8 +187,8 @@
   ],
   "event_risk": {
     "expected_move": "\u00b14.0%",
-    "expected_range_low": 56881.34,
-    "expected_range_high": 61621.46,
+    "expected_range_low": 56970.14,
+    "expected_range_high": 61717.66,
     "direction": "UNCERTAIN",
     "recommendation": "Reduce position size by 50% before event",
     "event": {
@@ -229,31 +229,31 @@
     "source": "yfinance spot BTC ETFs (proxy, not true creation/redemption flow)"
   },
   "onchain": {
-    "mvrv_zscore": -1.247,
-    "miner_reserves": 313189233.0,
-    "nvt_ratio": 87.36,
+    "mvrv_zscore": -1.238,
+    "miner_reserves": 315544137.0,
+    "nvt_ratio": 87.85,
     "hashrate_trend": "FALLING",
     "mvrv_is_proxy": true,
-    "miner_reserves_trend": "FALLING",
+    "miner_reserves_trend": "RISING",
     "hashrate_source": "mempool.space (blockchain.info unavailable)"
   },
   "exit_strategy": {
-    "entry": 59253.1,
+    "entry": 59262.5,
     "signal": "LONG",
-    "current_price": 59845.631,
+    "current_price": 59855.125,
     "scenarios": [
       {
-        "condition": "Price hits TP1 ($61030.69)",
+        "condition": "Price hits TP1 ($61040.38)",
         "action": "Take 50% profit",
         "reason": "Lock in gains, reduce risk"
       },
       {
-        "condition": "Price hits TP2 ($62808.29)",
+        "condition": "Price hits TP2 ($62818.25)",
         "action": "Take remaining 50% profit",
         "reason": "Target hit, complete the trade"
       },
       {
-        "condition": "Price hits SL ($57475.51)",
+        "condition": "Price hits SL ($57484.62)",
         "action": "Exit immediately",
         "reason": "Stop-loss protects capital"
       },
@@ -267,10 +267,10 @@
   "ml_predictions": {
     "BTC": {
       "bilstm_score": 0.7,
-      "cnn_score": 0.5,
-      "ensemble_score": 0.6,
+      "cnn_score": 0.802,
+      "ensemble_score": 0.751,
       "action": "BUY",
-      "confidence": 0.6,
+      "confidence": 0.751,
       "trade_qualified": true
     }
   },
