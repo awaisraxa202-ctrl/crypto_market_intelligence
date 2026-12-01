@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 3609.876828045494,
+  "cash": 4352.155944883469,
   "positions": {
     "SOL": {
       "asset": "SOL",
@@ -88,24 +88,6 @@
       "risk_distance": 0.7587370000000107,
       "entry_conviction": 0.59,
       "expected_hours": 7,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
-    },
-    "BNB@4h": {
-      "asset": "BNB",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 1.3367043405816468,
-      "avg_entry": 561.07,
-      "opened": "2026-12-01T03:04:17.772255",
-      "tranches": 1,
-      "last_tranche_notional": 749.9847043701446,
-      "stop_loss": 565.251009,
-      "take_profit_1": 549.3,
-      "take_profit_2": 549.3,
-      "risk_distance": 4.181008999999904,
-      "entry_conviction": 0.58,
-      "expected_hours": 9,
       "tp1_hit": true,
       "stop_moved_to_breakeven": false
     },
@@ -6146,13 +6128,26 @@
       "opened": "2026-11-15T03:03:57.328132",
       "closed": "2026-11-30T03:15:32.463416",
       "holding_days": 15
+    },
+    {
+      "asset": "BNB",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 561.07,
+      "exit_price": 565.70321,
+      "qty": 1.33670434,
+      "tranches": 1,
+      "pnl": -6.19,
+      "return_pct": -0.83,
+      "opened": "2026-12-01T03:04:17.772255",
+      "closed": "2026-12-01T04:00:52.134736",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-02T19:04:03.103761",
-      "equity": 8492.27
-    },
     {
       "ts": "2026-11-02T19:54:01.603809",
       "equity": 8494.91
@@ -8148,6 +8143,10 @@
     {
       "ts": "2026-12-01T03:04:17.772277",
       "equity": 9483.09
+    },
+    {
+      "ts": "2026-12-01T04:00:55.575886",
+      "equity": 9490.07
     }
   ],
   "stats": {
@@ -8163,38 +8162,34 @@
         "avg_holding_days": 8.4
       },
       "INTRADAY_4H": {
-        "closed": 329,
+        "closed": 330,
         "wins": 163,
-        "losses": 166,
-        "win_rate": 49.5,
+        "losses": 167,
+        "win_rate": 49.4,
         "profit_factor": 1.3,
-        "net_pnl": 440.65,
-        "open": 5,
+        "net_pnl": 434.46,
+        "open": 4,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9483.09,
-    "cash": 3609.88,
-    "open_positions": 7,
-    "total_return_pct": -5.17,
-    "closed_trades": 350,
+    "equity": 9490.07,
+    "cash": 4352.16,
+    "open_positions": 6,
+    "total_return_pct": -5.1,
+    "closed_trades": 351,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
     "wins": 173,
-    "losses": 177,
-    "win_rate": 49.4,
-    "win_rate_basis": "173W/177L from 350 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 1.09,
+    "losses": 178,
+    "win_rate": 49.3,
+    "win_rate_basis": "173W/178L from 351 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.08,
     "avg_win": 15.36,
-    "avg_loss": -13.83,
+    "avg_loss": -13.78,
     "dca_positions": 0,
     "last_events": [
-      "ADA \u26a14h OPENED SHORT 8091.917567 @ 0.1511 \u2192 0.14765 (~7h)",
-      "XRP \u26a14h OPENED SHORT 1089.775741 @ 0.9532 \u2192 0.9327 (~8h)",
-      "SOL \u26a14h OPENED SHORT 11.992479 @ 73.6000 \u2192 72.01 (~7h)",
-      "BNB \u26a14h OPENED SHORT 1.336704 @ 561.0700 \u2192 549.3 (~9h)",
-      "AVAX \u26a14h OPENED SHORT 95.570186 @ 6.6680 \u2192 6.566 (~5h)"
+      "BNB@4h stopped out between full runs (-6.19)"
     ]
   }
 }
