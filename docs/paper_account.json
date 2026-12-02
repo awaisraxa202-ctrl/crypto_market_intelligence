@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 6902.863870455747,
+  "cash": 8131.806164961207,
   "positions": {
     "SOL": {
       "asset": "SOL",
@@ -36,24 +36,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "ETH@4h": {
-      "asset": "ETH",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 0.7302104707433767,
-      "avg_entry": 1668.81,
-      "opened": "2026-12-02T17:03:31.277893",
-      "tranches": 1,
-      "last_tranche_notional": 1218.5825356812545,
-      "stop_loss": 1684.467563,
-      "take_profit_1": 1650.0,
-      "take_profit_2": 1650.0,
-      "risk_distance": 15.657562999999982,
-      "entry_conviction": 0.45,
-      "expected_hours": 4,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     }
   },
   "closed_trades": [
@@ -6261,13 +6243,26 @@
       "opened": "2026-12-01T11:04:33.537173",
       "closed": "2026-12-02T14:15:51.575797",
       "holding_days": 1
+    },
+    {
+      "asset": "ETH",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "TAKE_PROFIT_2",
+      "successful": true,
+      "profitable": true,
+      "entry_price": 1668.81,
+      "exit_price": 1651.32,
+      "qty": 0.73021047,
+      "tranches": 1,
+      "pnl": 12.77,
+      "return_pct": 1.05,
+      "opened": "2026-12-02T17:03:31.277893",
+      "closed": "2026-12-02T21:45:40.565255",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-04T17:03:29.975183",
-      "equity": 8411.87
-    },
     {
       "ts": "2026-11-04T18:45:57.321210",
       "equity": 8394.97
@@ -8263,6 +8258,10 @@
     {
       "ts": "2026-12-02T21:03:50.025830",
       "equity": 9439.19
+    },
+    {
+      "ts": "2026-12-02T21:45:40.584581",
+      "equity": 9434.93
     }
   ],
   "stats": {
@@ -8278,32 +8277,34 @@
         "avg_holding_days": 8.4
       },
       "INTRADAY_4H": {
-        "closed": 340,
-        "wins": 167,
+        "closed": 341,
+        "wins": 168,
         "losses": 173,
-        "win_rate": 49.1,
-        "profit_factor": 1.3,
-        "net_pnl": 452.84,
-        "open": 1,
+        "win_rate": 49.3,
+        "profit_factor": 1.31,
+        "net_pnl": 465.61,
+        "open": 0,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9439.19,
-    "cash": 6902.86,
-    "open_positions": 3,
-    "total_return_pct": -5.61,
-    "closed_trades": 361,
+    "equity": 9434.93,
+    "cash": 8131.81,
+    "open_positions": 2,
+    "total_return_pct": -5.65,
+    "closed_trades": 362,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
-    "wins": 177,
+    "wins": 178,
     "losses": 184,
-    "win_rate": 49.0,
-    "win_rate_basis": "177W/184L from 361 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "win_rate": 49.2,
+    "win_rate_basis": "178W/184L from 362 closed trades (excl. 0 pre-fix + 4 corrupted)",
     "profit_factor": 1.09,
-    "avg_win": 15.4,
+    "avg_win": 15.39,
     "avg_loss": -13.61,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "ETH@4h TP2 hit between full runs \u2014 closed (+12.77)"
+    ]
   }
 }
