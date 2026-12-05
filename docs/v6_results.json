@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-05T18:34:25.761509",
-  "imbalance": 0.02,
+  "timestamp": "2026-12-05T19:05:54.921188",
+  "imbalance": 0.711,
   "regime": {
     "regime": "UNKNOWN_UNCERTAINTY",
     "description": "Trade policy uncertainty unavailable \u2014 regime not determined",
@@ -15,31 +15,31 @@
   },
   "ml_signal": {
     "bilstm_score": 0.7,
-    "cnn_score": 0.0,
-    "ensemble_score": 0.35,
-    "action": "SELL",
-    "confidence": 0.65,
+    "cnn_score": 0.766,
+    "ensemble_score": 0.733,
+    "action": "BUY",
+    "confidence": 0.733,
     "trade_qualified": true
   },
   "big_trade": {
-    "position_size": 0.2072,
-    "risk_pct": 3.65,
-    "target_movement": 1761.9879999999998,
+    "position_size": 0.2148,
+    "risk_pct": 3.73,
+    "target_movement": 1737.556,
     "trade_type": "BIG"
   },
   "small_trade": {
-    "position_size": 0.1873,
-    "risk_pct": 0.83,
-    "target_movement": 440.49699999999996,
+    "position_size": 0.1995,
+    "risk_pct": 0.87,
+    "target_movement": 434.389,
     "trade_type": "SMALL"
   },
   "explanation": {
     "asset": "BTC",
-    "signal": "SELL",
-    "confidence": 0.65,
+    "signal": "BUY",
+    "confidence": 0.733,
     "summary": "HOLD BTC \u2014 Mixed signals. Wait for clarity.",
     "factors": [
-      "\u274c order_book: Order book data unavailable",
+      "\u2705 order_book: Bullish order book imbalance",
       "\u2705 onchain: Low NVT ratio",
       "\u2705 sentiment: Fear & Greed in buy zone"
     ],
@@ -47,70 +47,70 @@
     "historical_trades": [
       {
         "date": "2026-02-05",
-        "similarity": 95.5,
+        "similarity": 95.2,
         "future_5d_return": 9.43,
         "rsi": 12.5,
         "price_vs_sma50": -0.2855
       },
       {
         "date": "2026-11-20",
-        "similarity": 89.9,
+        "similarity": 89.6,
         "future_5d_return": 2.66,
         "rsi": 9.6,
         "price_vs_sma50": -0.2425
       },
       {
         "date": "2026-06-05",
-        "similarity": 89.7,
+        "similarity": 89.5,
         "future_5d_return": 0.7,
         "rsi": 11.7,
         "price_vs_sma50": -0.2009
       },
       {
         "date": "2026-06-03",
-        "similarity": 89.1,
+        "similarity": 88.9,
         "future_5d_return": -1.5,
         "rsi": 12.6,
         "price_vs_sma50": -0.1671
       },
       {
         "date": "2026-11-21",
-        "similarity": 88.8,
+        "similarity": 88.5,
         "future_5d_return": 0.68,
         "rsi": 14.8,
         "price_vs_sma50": -0.221
       },
       {
-        "date": "2026-02-11",
-        "similarity": 88.5,
-        "future_5d_return": 2.7,
-        "rsi": 24.3,
-        "price_vs_sma50": -0.2182
-      },
-      {
-        "date": "2026-06-04",
-        "similarity": 88.5,
-        "future_5d_return": -3.33,
-        "rsi": 12.1,
-        "price_vs_sma50": -0.1676
-      },
-      {
         "date": "2026-11-14",
-        "similarity": 88.5,
+        "similarity": 88.3,
         "future_5d_return": -3.43,
         "rsi": 22.2,
         "price_vs_sma50": -0.2
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-06-04",
         "similarity": 88.2,
+        "future_5d_return": -3.33,
+        "rsi": 12.1,
+        "price_vs_sma50": -0.1676
+      },
+      {
+        "date": "2026-02-11",
+        "similarity": 88.1,
+        "future_5d_return": 2.7,
+        "rsi": 24.3,
+        "price_vs_sma50": -0.2182
+      },
+      {
+        "date": "2026-11-19",
+        "similarity": 88.0,
         "future_5d_return": -3.51,
         "rsi": 11.2,
         "price_vs_sma50": -0.2077
       },
       {
         "date": "2026-11-18",
-        "similarity": 88.0,
+        "similarity": 87.8,
         "future_5d_return": -2.81,
         "rsi": 9.4,
         "price_vs_sma50": -0.1985
@@ -123,7 +123,7 @@
   "narrative": {
     "date": "December 05, 2026",
     "macro": "Macro Regime: UNKNOWN_UNCERTAINTY \u2014 Trade policy uncertainty unavailable \u2014 regime not determined",
-    "technicals": "Order book shows bearish imbalance. More sell orders than buy orders.",
+    "technicals": "Order book shows bullish imbalance. More buy orders than sell orders.",
     "sentiment": "Extreme Fear \u2014 Contrarian buying opportunity.",
     "upcoming_events": "Next event: CPI Report on 2026-12-12 (Impact: MEDIUM)",
     "trader_comment": "Market is in a consolidation phase. Watch for breakout."
@@ -193,8 +193,8 @@
   ],
   "event_risk": {
     "expected_move": "\u00b14.0%",
-    "expected_range_low": 41901.41,
-    "expected_range_high": 45393.19,
+    "expected_range_low": 41604.19,
+    "expected_range_high": 45071.21,
     "direction": "UNCERTAIN",
     "recommendation": "Reduce position size by 50% before event",
     "event": {
@@ -235,43 +235,48 @@
     "source": "yfinance spot BTC ETFs (proxy, not true creation/redemption flow)"
   },
   "onchain": {
-    "mvrv_zscore": -2.663,
-    "miner_reserves": 320693921.0,
-    "nvt_ratio": 7.39,
+    "mvrv_zscore": -2.695,
+    "miner_reserves": 318046291.0,
+    "nvt_ratio": 7.46,
     "hashrate_trend": "FALLING",
     "mvrv_is_proxy": true,
-    "miner_reserves_trend": "RISING",
+    "miner_reserves_trend": "FALLING",
     "hashrate_source": "mempool.space (blockchain.info unavailable)"
   },
   "exit_strategy": {
-    "entry": 44049.7,
-    "signal": "SHORT",
-    "current_price": 44490.197,
+    "entry": 43438.9,
+    "signal": "LONG",
+    "current_price": 43873.289000000004,
     "scenarios": [
       {
-        "condition": "Price hits TP1 ($42728.21)",
+        "condition": "Price hits TP1 ($44742.07)",
         "action": "Take 50% profit",
         "reason": "Lock in gains, reduce risk"
       },
       {
-        "condition": "Price hits TP2 ($41406.72)",
+        "condition": "Price hits TP2 ($46045.23)",
         "action": "Take remaining 50% profit",
         "reason": "Target hit, complete the trade"
       },
       {
-        "condition": "Price hits SL ($45371.19)",
+        "condition": "Price hits SL ($42135.73)",
         "action": "Exit immediately",
         "reason": "Stop-loss protects capital"
+      },
+      {
+        "condition": "No target hit after 7 days",
+        "action": "Close position",
+        "reason": "Time-based exit, opportunity cost"
       }
     ]
   },
   "ml_predictions": {
     "BTC": {
       "bilstm_score": 0.7,
-      "cnn_score": 0.0,
-      "ensemble_score": 0.35,
-      "action": "SELL",
-      "confidence": 0.65,
+      "cnn_score": 0.766,
+      "ensemble_score": 0.733,
+      "action": "BUY",
+      "confidence": 0.733,
       "trade_qualified": true
     }
   },
