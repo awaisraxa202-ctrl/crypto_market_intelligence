@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-07T15:06:06.845171",
-  "imbalance": 0.169,
+  "timestamp": "2026-12-07T17:06:53.502844",
+  "imbalance": 0.367,
   "regime": {
     "regime": "UNKNOWN_UNCERTAINTY",
     "description": "Trade policy uncertainty unavailable \u2014 regime not determined",
@@ -15,84 +15,100 @@
   },
   "ml_signal": {
     "bilstm_score": 0.7,
-    "cnn_score": 0.053,
-    "ensemble_score": 0.377,
-    "action": "SELL",
-    "confidence": 0.623,
-    "trade_qualified": true
+    "cnn_score": 0.35,
+    "ensemble_score": 0.525,
+    "action": "HOLD",
+    "confidence": 0.525,
+    "trade_qualified": false
   },
   "big_trade": {
-    "position_size": 0.1942,
-    "risk_pct": 3.62,
-    "target_movement": 1865.356,
-    "trade_type": "BIG"
+    "position_size": 0,
+    "risk_pct": 0,
+    "target_movement": 0,
+    "trade_type": "BIG",
+    "gated_reason": "not trade_qualified (action=HOLD)"
   },
   "small_trade": {
-    "position_size": 0.174,
-    "risk_pct": 0.81,
-    "target_movement": 466.339,
-    "trade_type": "SMALL"
+    "position_size": 0,
+    "risk_pct": 0,
+    "target_movement": 0,
+    "trade_type": "SMALL",
+    "gated_reason": "not trade_qualified (action=HOLD)"
   },
   "explanation": {
     "asset": "BTC",
-    "signal": "SELL",
-    "confidence": 0.623,
+    "signal": "HOLD",
+    "confidence": 0.525,
     "summary": "HOLD BTC \u2014 Mixed signals. Wait for clarity.",
     "factors": [
       "\u274c order_book: Order book data unavailable",
-      "\u274c onchain: NVT ratio normal",
+      "\u2705 onchain: Low NVT ratio",
       "\u2705 sentiment: Fear & Greed in buy zone"
     ],
-    "historical_evidence": "Similar setups have shown a 50% win rate across 10 comparable past conditions.",
+    "historical_evidence": "Similar setups have shown a 40% win rate across 10 comparable past conditions.",
     "historical_trades": [
       {
         "date": "2026-02-11",
-        "similarity": 95.9,
+        "similarity": 96.4,
         "future_5d_return": 2.7,
         "rsi": 24.3,
         "price_vs_sma50": -0.2182
       },
       {
         "date": "2026-02-12",
-        "similarity": 95.2,
+        "similarity": 95.7,
         "future_5d_return": 1.92,
         "rsi": 26.7,
         "price_vs_sma50": -0.2242
       },
       {
         "date": "2026-02-07",
-        "similarity": 94.8,
+        "similarity": 95.3,
         "future_5d_return": -4.42,
         "rsi": 27.4,
         "price_vs_sma50": -0.2065
       },
       {
         "date": "2026-02-10",
-        "similarity": 94.7,
+        "similarity": 95.2,
         "future_5d_return": -0.01,
         "rsi": 25.4,
         "price_vs_sma50": -0.2018
       },
       {
         "date": "2026-02-06",
-        "similarity": 94.0,
+        "similarity": 94.4,
         "future_5d_return": -4.93,
         "rsi": 28.0,
         "price_vs_sma50": -0.1956
       },
       {
         "date": "2026-02-09",
-        "similarity": 93.6,
+        "similarity": 94.0,
         "future_5d_return": -0.47,
         "rsi": 27.8,
         "price_vs_sma50": -0.1904
       },
       {
         "date": "2026-02-08",
-        "similarity": 92.9,
+        "similarity": 93.4,
         "future_5d_return": -2.09,
         "rsi": 30.8,
         "price_vs_sma50": -0.1913
+      },
+      {
+        "date": "2026-11-17",
+        "similarity": 92.8,
+        "future_5d_return": -5.71,
+        "rsi": 22.6,
+        "price_vs_sma50": -0.1787
+      },
+      {
+        "date": "2026-11-21",
+        "similarity": 92.8,
+        "future_5d_return": 0.68,
+        "rsi": 14.8,
+        "price_vs_sma50": -0.221
       },
       {
         "date": "2026-11-24",
@@ -100,25 +116,11 @@
         "future_5d_return": 0.36,
         "rsi": 17.9,
         "price_vs_sma50": -0.2102
-      },
-      {
-        "date": "2026-11-21",
-        "similarity": 92.7,
-        "future_5d_return": 0.68,
-        "rsi": 14.8,
-        "price_vs_sma50": -0.221
-      },
-      {
-        "date": "2026-02-05",
-        "similarity": 92.6,
-        "future_5d_return": 9.43,
-        "rsi": 12.5,
-        "price_vs_sma50": -0.2855
       }
     ],
-    "risk_warning": "\u2705 Moderate confidence. Standard position size recommended.",
+    "risk_warning": "\u26a0\ufe0f Low confidence trade. Reduce position size by 50%.",
     "trader_comment": "No clear directional bias. Patience is key.",
-    "historical_win_rate": 50.0
+    "historical_win_rate": 40.0
   },
   "narrative": {
     "date": "December 07, 2026",
@@ -131,12 +133,12 @@
   "macro_data": {
     "fed_trend": "NOT_CONFIGURED",
     "fed_label": "FRED_API_KEY not configured",
-    "dxy": 104.67,
+    "dxy": 104.68,
     "dxy_trend": "FALLING",
-    "dxy_label": "FALLING (104.67)",
-    "vix": 22.79,
+    "dxy_label": "FALLING (104.68)",
+    "vix": 23.69,
     "vix_level": "MEDIUM",
-    "vix_label": "ELEVATED (22.79)",
+    "vix_label": "ELEVATED (23.69)",
     "liquidity": "TIGHTENING",
     "liquidity_desc": "Short-end yield 4.23% (rising vs 5d ago)",
     "fed_impact": "\ud83d\udfe1 NEUTRAL",
@@ -193,8 +195,8 @@
   ],
   "event_risk": {
     "expected_move": "\u00b14.0%",
-    "expected_range_low": 45078.72,
-    "expected_range_high": 48835.28,
+    "expected_range_low": 45436.03,
+    "expected_range_high": 49222.37,
     "direction": "UNCERTAIN",
     "recommendation": "Reduce position size by 50% before event",
     "event": {
@@ -205,74 +207,58 @@
     }
   },
   "etf_data": {
-    "total_net_flow": 1660458849.16,
+    "total_net_flow": 3242915052.63,
     "cumulative_holdings": null,
-    "daily_change": -3.53,
+    "daily_change": -2.9,
     "etfs_tracked": 4,
     "per_etf": {
       "IBIT": {
-        "close": 26.58,
-        "dollar_volume": 1376777525.6,
-        "pct_change": -3.5
+        "close": 26.76,
+        "dollar_volume": 2572717502.94,
+        "pct_change": -2.85
       },
       "FBTC": {
-        "close": 40.85,
-        "dollar_volume": 202386415.44,
-        "pct_change": -3.52
+        "close": 41.12,
+        "dollar_volume": 505609142.9,
+        "pct_change": -2.89
       },
       "ARKB": {
-        "close": 15.58,
-        "dollar_volume": 29023872.8,
-        "pct_change": -3.53
+        "close": 15.67,
+        "dollar_volume": 56301667.8,
+        "pct_change": -2.97
       },
       "BITB": {
-        "close": 25.47,
-        "dollar_volume": 52271035.32,
-        "pct_change": -3.56
+        "close": 25.65,
+        "dollar_volume": 108286738.99,
+        "pct_change": -2.89
       }
     },
     "metric": "dollar_volume_proxy",
     "source": "yfinance spot BTC ETFs (proxy, not true creation/redemption flow)"
   },
   "onchain": {
-    "mvrv_zscore": -2.248,
-    "miner_reserves": 315434215.0,
-    "nvt_ratio": 20.19,
+    "mvrv_zscore": -2.22,
+    "miner_reserves": 328285405.0,
+    "nvt_ratio": 19.1,
     "hashrate_trend": "RISING",
     "mvrv_is_proxy": true,
-    "miner_reserves_trend": "FALLING",
+    "miner_reserves_trend": "RISING",
     "hashrate_source": "mempool.space (blockchain.info unavailable)"
   },
   "exit_strategy": {
-    "entry": 46633.9,
-    "signal": "SHORT",
-    "current_price": 47100.239,
-    "scenarios": [
-      {
-        "condition": "Price hits TP1 ($45234.88)",
-        "action": "Take 50% profit",
-        "reason": "Lock in gains, reduce risk"
-      },
-      {
-        "condition": "Price hits TP2 ($43835.87)",
-        "action": "Take remaining 50% profit",
-        "reason": "Target hit, complete the trade"
-      },
-      {
-        "condition": "Price hits SL ($48032.92)",
-        "action": "Exit immediately",
-        "reason": "Stop-loss protects capital"
-      }
-    ]
+    "entry": 47281.9,
+    "signal": "NO TRADE",
+    "current_price": 47754.719000000005,
+    "scenarios": []
   },
   "ml_predictions": {
     "BTC": {
       "bilstm_score": 0.7,
-      "cnn_score": 0.053,
-      "ensemble_score": 0.377,
-      "action": "SELL",
-      "confidence": 0.623,
-      "trade_qualified": true
+      "cnn_score": 0.35,
+      "ensemble_score": 0.525,
+      "action": "HOLD",
+      "confidence": 0.525,
+      "trade_qualified": false
     }
   },
   "order_book_history_depth": 1,
@@ -310,7 +296,7 @@
         {
           "side": "LONG",
           "entry": 78808.3,
-          "exit": 78443.475,
+          "exit": 78443.4867,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
@@ -326,7 +312,7 @@
         {
           "side": "LONG",
           "entry": 77268.3,
-          "exit": 76831.1021,
+          "exit": 76831.1066,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
@@ -334,7 +320,7 @@
         {
           "side": "LONG",
           "entry": 77525.7,
-          "exit": 77087.9258,
+          "exit": 77087.9296,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
@@ -358,7 +344,7 @@
         {
           "side": "LONG",
           "entry": 79262.5,
-          "exit": 78919.8415,
+          "exit": 78919.8417,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
@@ -366,7 +352,7 @@
         {
           "side": "LONG",
           "entry": 78210.6,
-          "exit": 77824.2831,
+          "exit": 77824.2833,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 3
@@ -398,7 +384,7 @@
         {
           "side": "SHORT",
           "entry": 77993.0,
-          "exit": 78411.3552,
+          "exit": 78411.3551,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
@@ -655,7 +641,7 @@
         {
           "side": "LONG",
           "entry": 2417.85,
-          "exit": 2400.5684,
+          "exit": 2400.5685,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
@@ -663,7 +649,7 @@
         {
           "side": "LONG",
           "entry": 2413.13,
-          "exit": 2396.065,
+          "exit": 2396.0651,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
@@ -671,7 +657,7 @@
         {
           "side": "LONG",
           "entry": 2389.63,
-          "exit": 2371.6411,
+          "exit": 2371.6412,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 2
