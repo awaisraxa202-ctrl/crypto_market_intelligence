@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 3795.72486222505,
+  "cash": 4523.438979849571,
   "positions": {
     "BTC": {
       "asset": "BTC",
@@ -87,24 +87,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "AVAX@4h": {
-      "asset": "AVAX",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 131.71670124632965,
-      "avg_entry": 5.654,
-      "opened": "2026-12-07T15:03:32.765560",
-      "tranches": 1,
-      "last_tranche_notional": 744.7262288467479,
-      "stop_loss": 5.767,
-      "take_profit_1": 5.361836,
-      "take_profit_2": 5.361836,
-      "risk_distance": 0.11300000000000043,
-      "entry_conviction": 0.45,
-      "expected_hours": 10,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     },
     "DOGE@4h": {
       "asset": "DOGE",
@@ -6501,13 +6483,26 @@
       "opened": "2026-12-07T13:03:26.660720",
       "closed": "2026-12-08T01:45:46.022716",
       "holding_days": 0
+    },
+    {
+      "asset": "AVAX",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 5.654,
+      "exit_price": 5.771614,
+      "qty": 131.71670125,
+      "tranches": 1,
+      "pnl": -15.49,
+      "return_pct": -2.08,
+      "opened": "2026-12-07T15:03:32.765560",
+      "closed": "2026-12-08T10:15:45.163255",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-09T13:03:26.668047",
-      "equity": 8278.89
-    },
     {
       "ts": "2026-11-09T15:03:57.263131",
       "equity": 8287.02
@@ -8503,6 +8498,10 @@
     {
       "ts": "2026-12-08T09:03:29.425267",
       "equity": 9406.56
+    },
+    {
+      "ts": "2026-12-08T10:15:51.900178",
+      "equity": 9367.73
     }
   ],
   "stats": {
@@ -8518,35 +8517,34 @@
         "avg_holding_days": 9.0
       },
       "INTRADAY_4H": {
-        "closed": 347,
+        "closed": 348,
         "wins": 169,
-        "losses": 178,
-        "win_rate": 48.7,
-        "profit_factor": 1.26,
-        "net_pnl": 412.52,
-        "open": 3,
+        "losses": 179,
+        "win_rate": 48.6,
+        "profit_factor": 1.25,
+        "net_pnl": 397.03,
+        "open": 2,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9406.56,
-    "cash": 3795.72,
-    "open_positions": 8,
-    "total_return_pct": -5.93,
-    "closed_trades": 370,
+    "equity": 9367.73,
+    "cash": 4523.44,
+    "open_positions": 7,
+    "total_return_pct": -6.32,
+    "closed_trades": 371,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
     "wins": 181,
-    "losses": 189,
-    "win_rate": 48.9,
-    "win_rate_basis": "181W/189L from 370 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 1.12,
+    "losses": 190,
+    "win_rate": 48.8,
+    "win_rate_basis": "181W/190L from 371 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.11,
     "avg_win": 15.88,
-    "avg_loss": -13.58,
+    "avg_loss": -13.59,
     "dca_positions": 0,
     "last_events": [
-      "ETH \u26a14h skipped \u2014 portfolio risk cap (5.9% already at risk)",
-      "SOL \u26a14h skipped \u2014 portfolio risk cap (5.9% already at risk)"
+      "AVAX@4h stopped out between full runs (-15.49)"
     ]
   }
 }
