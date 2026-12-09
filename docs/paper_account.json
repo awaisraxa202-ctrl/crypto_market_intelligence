@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 5040.470951118102,
+  "cash": 5794.519879096705,
   "positions": {
     "BTC": {
       "asset": "BTC",
@@ -87,24 +87,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "ADA@4h": {
-      "asset": "ADA",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 6006.436414638012,
-      "avg_entry": 0.128604,
-      "opened": "2026-12-09T09:04:02.383605",
-      "tranches": 1,
-      "last_tranche_notional": 772.4517486681069,
-      "stop_loss": 0.1313,
-      "take_profit_1": 0.123561,
-      "take_profit_2": 0.123561,
-      "risk_distance": 0.002696000000000004,
-      "entry_conviction": 0.45,
-      "expected_hours": 10,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     }
   },
   "closed_trades": [
@@ -6567,13 +6549,26 @@
       "opened": "2026-12-08T11:04:18.143414",
       "closed": "2026-12-09T13:06:46.946619",
       "holding_days": 1
+    },
+    {
+      "asset": "ADA",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 0.128604,
+      "exit_price": 0.131405,
+      "qty": 6006.43641464,
+      "tranches": 1,
+      "pnl": -16.82,
+      "return_pct": -2.18,
+      "opened": "2026-12-09T09:04:02.383605",
+      "closed": "2026-12-09T14:45:46.731157",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-10T18:59:45.407776",
-      "equity": 8211.18
-    },
     {
       "ts": "2026-11-10T21:04:00.513580",
       "equity": 8218.72
@@ -8569,6 +8564,10 @@
     {
       "ts": "2026-12-09T13:50:52.837685",
       "equity": 9417.42
+    },
+    {
+      "ts": "2026-12-09T14:45:46.751143",
+      "equity": 9452.81
     }
   ],
   "stats": {
@@ -8584,32 +8583,34 @@
         "avg_holding_days": 9.0
       },
       "INTRADAY_4H": {
-        "closed": 353,
+        "closed": 354,
         "wins": 171,
-        "losses": 182,
-        "win_rate": 48.4,
-        "profit_factor": 1.25,
-        "net_pnl": 395.54,
-        "open": 1,
+        "losses": 183,
+        "win_rate": 48.3,
+        "profit_factor": 1.23,
+        "net_pnl": 378.72,
+        "open": 0,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9417.42,
-    "cash": 5040.47,
-    "open_positions": 6,
-    "total_return_pct": -5.83,
-    "closed_trades": 376,
+    "equity": 9452.81,
+    "cash": 5794.52,
+    "open_positions": 5,
+    "total_return_pct": -5.47,
+    "closed_trades": 377,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
     "wins": 183,
-    "losses": 193,
-    "win_rate": 48.7,
-    "win_rate_basis": "183W/193L from 376 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 1.11,
+    "losses": 194,
+    "win_rate": 48.5,
+    "win_rate_basis": "183W/194L from 377 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.1,
     "avg_win": 15.84,
-    "avg_loss": -13.51,
+    "avg_loss": -13.53,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "ADA@4h stopped out between full runs (-16.82)"
+    ]
   }
 }
