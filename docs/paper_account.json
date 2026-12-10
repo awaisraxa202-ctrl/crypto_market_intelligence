@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 4195.2983593371,
+  "cash": 5831.153327428488,
   "positions": {
     "BTC": {
       "asset": "BTC",
@@ -87,42 +87,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "XRP@4h": {
-      "asset": "XRP",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 1069.4880189249252,
-      "avg_entry": 0.81498,
-      "opened": "2026-12-09T23:03:35.728321",
-      "tranches": 1,
-      "last_tranche_notional": 871.6113456634356,
-      "stop_loss": 0.82677,
-      "take_profit_1": 0.8,
-      "take_profit_2": 0.8,
-      "risk_distance": 0.011789999999999967,
-      "entry_conviction": 0.63,
-      "expected_hours": 9,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
-    },
-    "BNB@4h": {
-      "asset": "BNB",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 1.6398196802989577,
-      "avg_entry": 451.64,
-      "opened": "2026-12-10T04:46:32.690176",
-      "tranches": 1,
-      "last_tranche_notional": 740.6081604102212,
-      "stop_loss": 457.270057,
-      "take_profit_1": 444.29,
-      "take_profit_2": 444.29,
-      "risk_distance": 5.630057000000022,
-      "entry_conviction": 0.45,
-      "expected_hours": 4,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     }
   },
   "closed_trades": [
@@ -6636,13 +6600,43 @@
       "opened": "2026-12-09T19:03:40.105883",
       "closed": "2026-12-09T19:06:57.807372",
       "holding_days": 0
+    },
+    {
+      "asset": "XRP",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "TAKE_PROFIT_2",
+      "successful": true,
+      "profitable": true,
+      "entry_price": 0.81498,
+      "exit_price": 0.80064,
+      "qty": 1069.48801892,
+      "tranches": 1,
+      "pnl": 15.34,
+      "return_pct": 1.76,
+      "opened": "2026-12-09T23:03:35.728321",
+      "closed": "2026-12-10T09:01:00.422994",
+      "holding_days": 0
+    },
+    {
+      "asset": "BNB",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "TAKE_PROFIT_2",
+      "successful": true,
+      "profitable": true,
+      "entry_price": 451.64,
+      "exit_price": 444.645432,
+      "qty": 1.63981968,
+      "tranches": 1,
+      "pnl": 11.47,
+      "return_pct": 1.55,
+      "opened": "2026-12-10T04:46:32.690176",
+      "closed": "2026-12-10T09:01:00.474721",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-11T17:03:55.916955",
-      "equity": 8268.96
-    },
     {
       "ts": "2026-11-11T17:32:44.969337",
       "equity": 8289.8
@@ -8638,6 +8632,10 @@
     {
       "ts": "2026-12-10T07:03:56.589477",
       "equity": 9390.54
+    },
+    {
+      "ts": "2026-12-10T09:01:00.496307",
+      "equity": 9342.58
     }
   ],
   "stats": {
@@ -8653,32 +8651,35 @@
         "avg_holding_days": 9.0
       },
       "INTRADAY_4H": {
-        "closed": 356,
-        "wins": 173,
+        "closed": 358,
+        "wins": 175,
         "losses": 183,
-        "win_rate": 48.6,
-        "profit_factor": 1.25,
-        "net_pnl": 401.86,
-        "open": 2,
+        "win_rate": 48.9,
+        "profit_factor": 1.26,
+        "net_pnl": 428.67,
+        "open": 0,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9390.54,
-    "cash": 4195.3,
-    "open_positions": 7,
-    "total_return_pct": -6.09,
-    "closed_trades": 379,
+    "equity": 9342.58,
+    "cash": 5831.15,
+    "open_positions": 5,
+    "total_return_pct": -6.57,
+    "closed_trades": 381,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
-    "wins": 185,
+    "wins": 187,
     "losses": 194,
-    "win_rate": 48.8,
-    "win_rate_basis": "185W/194L from 379 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 1.11,
-    "avg_win": 15.79,
+    "win_rate": 49.1,
+    "win_rate_basis": "187W/194L from 381 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.12,
+    "avg_win": 15.77,
     "avg_loss": -13.53,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "XRP@4h TP2 hit between full runs \u2014 closed (+15.34)",
+      "BNB@4h TP2 hit between full runs \u2014 closed (+11.47)"
+    ]
   }
 }
