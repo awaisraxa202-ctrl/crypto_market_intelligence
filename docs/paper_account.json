@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 4340.658143119527,
+  "cash": 5093.76262481834,
   "positions": {
     "BTC": {
       "asset": "BTC",
@@ -87,24 +87,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "ETH@4h": {
-      "asset": "ETH",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 0.5093198060247242,
-      "avg_entry": 1459.22,
-      "opened": "2026-12-10T15:04:06.820059",
-      "tranches": 1,
-      "last_tranche_notional": 743.209647347398,
-      "stop_loss": 1481.022692,
-      "take_profit_1": 1422.33,
-      "take_profit_2": 1422.33,
-      "risk_distance": 21.80269199999998,
-      "entry_conviction": 0.45,
-      "expected_hours": 6,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     },
     "XRP@4h": {
       "asset": "XRP",
@@ -6687,13 +6669,26 @@
       "opened": "2026-12-10T13:04:07.468388",
       "closed": "2026-12-10T23:03:26.970900",
       "holding_days": 0
+    },
+    {
+      "asset": "ETH",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "TIME_EXIT",
+      "successful": false,
+      "profitable": true,
+      "entry_price": 1459.22,
+      "exit_price": 1436.918616,
+      "qty": 0.50931981,
+      "tranches": 1,
+      "pnl": 11.36,
+      "return_pct": 1.53,
+      "opened": "2026-12-10T15:04:06.820059",
+      "closed": "2026-12-11T09:06:28.512024",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-12T11:03:46.959629",
-      "equity": 8188.73
-    },
     {
       "ts": "2026-11-12T13:03:52.520761",
       "equity": 8152.18
@@ -8689,6 +8684,10 @@
     {
       "ts": "2026-12-11T09:03:22.849572",
       "equity": 9267.94
+    },
+    {
+      "ts": "2026-12-11T09:06:31.750226",
+      "equity": 9287.34
     }
   ],
   "stats": {
@@ -8704,32 +8703,34 @@
         "avg_holding_days": 9.0
       },
       "INTRADAY_4H": {
-        "closed": 359,
-        "wins": 176,
+        "closed": 360,
+        "wins": 177,
         "losses": 183,
-        "win_rate": 49.0,
-        "profit_factor": 1.28,
-        "net_pnl": 454.12,
-        "open": 2,
+        "win_rate": 49.2,
+        "profit_factor": 1.29,
+        "net_pnl": 465.48,
+        "open": 1,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9267.94,
-    "cash": 4340.66,
-    "open_positions": 7,
-    "total_return_pct": -7.32,
-    "closed_trades": 382,
+    "equity": 9287.34,
+    "cash": 5093.76,
+    "open_positions": 6,
+    "total_return_pct": -7.13,
+    "closed_trades": 383,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
-    "wins": 188,
+    "wins": 189,
     "losses": 194,
-    "win_rate": 49.2,
-    "win_rate_basis": "188W/194L from 382 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 1.13,
-    "avg_win": 15.82,
+    "win_rate": 49.3,
+    "win_rate_basis": "189W/194L from 383 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.14,
+    "avg_win": 15.8,
     "avg_loss": -13.53,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "ETH@4h time-exited between full runs after 18h (+11.36)"
+    ]
   }
 }
