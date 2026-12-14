@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 3907.104305311479,
+  "cash": 4675.62875993228,
   "positions": {
     "BTC": {
       "asset": "BTC",
@@ -87,24 +87,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "BTC@4h": {
-      "asset": "BTC",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 0.01524738623358817,
-      "avg_entry": 48667.4,
-      "opened": "2026-12-13T05:04:27.230355",
-      "tranches": 1,
-      "last_tranche_notional": 742.0506447845289,
-      "stop_loss": 49147.244377,
-      "take_profit_1": 46800.0,
-      "take_profit_2": 46800.0,
-      "risk_distance": 479.84437700000126,
-      "entry_conviction": 0.43,
-      "expected_hours": 13,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     },
     "AVAX@4h": {
       "asset": "AVAX",
@@ -6892,13 +6874,26 @@
       "opened": "2026-12-14T05:03:22.216037",
       "closed": "2026-12-14T06:15:49.914564",
       "holding_days": 0
+    },
+    {
+      "asset": "BTC",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "TAKE_PROFIT_2",
+      "successful": true,
+      "profitable": true,
+      "entry_price": 48667.4,
+      "exit_price": 46837.44,
+      "qty": 0.01524739,
+      "tranches": 1,
+      "pnl": 27.9,
+      "return_pct": 3.76,
+      "opened": "2026-12-13T05:04:27.230355",
+      "closed": "2026-12-14T09:06:31.961227",
+      "holding_days": 1
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-15T08:32:47.080174",
-      "equity": 8775.04
-    },
     {
       "ts": "2026-11-15T09:03:52.194042",
       "equity": 8819.57
@@ -8894,6 +8889,10 @@
     {
       "ts": "2026-12-14T09:03:24.582060",
       "equity": 9263.71
+    },
+    {
+      "ts": "2026-12-14T09:06:32.025854",
+      "equity": 9309.44
     }
   ],
   "stats": {
@@ -8909,32 +8908,34 @@
         "avg_holding_days": 9.0
       },
       "INTRADAY_4H": {
-        "closed": 370,
-        "wins": 180,
+        "closed": 371,
+        "wins": 181,
         "losses": 190,
-        "win_rate": 48.6,
-        "profit_factor": 1.27,
-        "net_pnl": 450.72,
-        "open": 3,
+        "win_rate": 48.8,
+        "profit_factor": 1.29,
+        "net_pnl": 478.62,
+        "open": 2,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9263.71,
-    "cash": 3907.1,
-    "open_positions": 8,
-    "total_return_pct": -7.36,
-    "closed_trades": 393,
+    "equity": 9309.44,
+    "cash": 4675.63,
+    "open_positions": 7,
+    "total_return_pct": -6.91,
+    "closed_trades": 394,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
-    "wins": 192,
+    "wins": 193,
     "losses": 201,
-    "win_rate": 48.9,
-    "win_rate_basis": "192W/201L from 393 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 1.13,
-    "avg_win": 15.71,
+    "win_rate": 49.0,
+    "win_rate_basis": "193W/201L from 394 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.14,
+    "avg_win": 15.78,
     "avg_loss": -13.29,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "BTC@4h TP2 hit between full runs \u2014 closed (+27.90)"
+    ]
   }
 }
