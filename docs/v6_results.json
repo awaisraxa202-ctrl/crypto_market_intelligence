@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-14T09:05:58.109186",
-  "imbalance": 0.037,
+  "timestamp": "2026-12-14T11:06:05.205529",
+  "imbalance": 0.634,
   "regime": {
     "regime": "UNKNOWN_UNCERTAINTY",
     "description": "Trade policy uncertainty unavailable \u2014 regime not determined",
@@ -15,31 +15,31 @@
   },
   "ml_signal": {
     "bilstm_score": 0.7,
-    "cnn_score": 0.0,
-    "ensemble_score": 0.35,
-    "action": "SELL",
-    "confidence": 0.65,
+    "cnn_score": 0.651,
+    "ensemble_score": 0.675,
+    "action": "BUY",
+    "confidence": 0.675,
     "trade_qualified": true
   },
   "big_trade": {
-    "position_size": 0.1944,
-    "risk_pct": 3.65,
-    "target_movement": 1877.7520000000002,
+    "position_size": 0.1962,
+    "risk_pct": 3.67,
+    "target_movement": 1873.168,
     "trade_type": "BIG"
   },
   "small_trade": {
-    "position_size": 0.1757,
-    "risk_pct": 0.83,
-    "target_movement": 469.43800000000005,
+    "position_size": 0.1788,
+    "risk_pct": 0.84,
+    "target_movement": 468.292,
     "trade_type": "SMALL"
   },
   "explanation": {
     "asset": "BTC",
-    "signal": "SELL",
-    "confidence": 0.65,
+    "signal": "BUY",
+    "confidence": 0.675,
     "summary": "HOLD BTC \u2014 Mixed signals. Wait for clarity.",
     "factors": [
-      "\u274c order_book: Order book data unavailable",
+      "\u2705 order_book: Bullish order book imbalance",
       "\u274c onchain: NVT ratio normal",
       "\u2705 sentiment: Fear & Greed in buy zone"
     ],
@@ -47,8 +47,8 @@
     "historical_trades": [
       {
         "date": "2026-12-09",
-        "similarity": 98.2,
-        "future_5d_return": -7.11,
+        "similarity": 98.3,
+        "future_5d_return": -6.98,
         "rsi": 31.4,
         "price_vs_sma50": -0.2484
       },
@@ -81,18 +81,18 @@
         "price_vs_sma50": -0.1904
       },
       {
-        "date": "2026-12-08",
-        "similarity": 96.0,
-        "future_5d_return": 0.6,
-        "rsi": 24.2,
-        "price_vs_sma50": -0.3021
-      },
-      {
         "date": "2026-02-10",
         "similarity": 95.9,
         "future_5d_return": -0.01,
         "rsi": 25.4,
         "price_vs_sma50": -0.2018
+      },
+      {
+        "date": "2026-12-08",
+        "similarity": 95.9,
+        "future_5d_return": 0.6,
+        "rsi": 24.2,
+        "price_vs_sma50": -0.3021
       },
       {
         "date": "2026-02-07",
@@ -103,14 +103,14 @@
       },
       {
         "date": "2026-02-08",
-        "similarity": 95.0,
+        "similarity": 95.1,
         "future_5d_return": -2.09,
         "rsi": 30.8,
         "price_vs_sma50": -0.1913
       },
       {
         "date": "2026-12-07",
-        "similarity": 95.0,
+        "similarity": 94.9,
         "future_5d_return": 0.43,
         "rsi": 22.9,
         "price_vs_sma50": -0.3074
@@ -123,7 +123,7 @@
   "narrative": {
     "date": "December 14, 2026",
     "macro": "Macro Regime: UNKNOWN_UNCERTAINTY \u2014 Trade policy uncertainty unavailable \u2014 regime not determined",
-    "technicals": "Order book shows bearish imbalance. More sell orders than buy orders.",
+    "technicals": "Order book shows bullish imbalance. More buy orders than sell orders.",
     "sentiment": "Extreme Fear \u2014 Contrarian buying opportunity.",
     "upcoming_events": "Next event: FOMC Meeting on 2026-12-16 (Impact: HIGH)",
     "trader_comment": "Market is in a consolidation phase. Watch for breakout."
@@ -131,12 +131,12 @@
   "macro_data": {
     "fed_trend": "NOT_CONFIGURED",
     "fed_label": "FRED_API_KEY not configured",
-    "dxy": 105.69,
+    "dxy": 105.71,
     "dxy_trend": "RISING",
-    "dxy_label": "RISING (105.69)",
-    "vix": 22.86,
+    "dxy_label": "RISING (105.71)",
+    "vix": 23.79,
     "vix_level": "MEDIUM",
-    "vix_label": "ELEVATED (22.86)",
+    "vix_label": "ELEVATED (23.79)",
     "liquidity": "TIGHTENING",
     "liquidity_desc": "Short-end yield 4.24% (rising vs 5d ago)",
     "fed_impact": "\ud83d\udfe1 NEUTRAL",
@@ -187,8 +187,8 @@
   ],
   "event_risk": {
     "expected_move": "\u00b14.0%",
-    "expected_range_low": 44971.97,
-    "expected_range_high": 48719.63,
+    "expected_range_low": 45047.62,
+    "expected_range_high": 48801.58,
     "direction": "UNCERTAIN",
     "recommendation": "Reduce position size by 50% before event",
     "event": {
@@ -229,43 +229,48 @@
     "source": "yfinance spot BTC ETFs (proxy, not true creation/redemption flow)"
   },
   "onchain": {
-    "mvrv_zscore": -2.056,
-    "miner_reserves": 313833029.0,
-    "nvt_ratio": 50.24,
+    "mvrv_zscore": -2.05,
+    "miner_reserves": 313471274.0,
+    "nvt_ratio": 50.49,
     "hashrate_trend": "RISING",
     "mvrv_is_proxy": true,
     "miner_reserves_trend": "FALLING",
     "hashrate_source": "mempool.space (blockchain.info unavailable)"
   },
   "exit_strategy": {
-    "entry": 46943.8,
-    "signal": "SHORT",
-    "current_price": 47413.238000000005,
+    "entry": 46829.2,
+    "signal": "LONG",
+    "current_price": 47297.492,
     "scenarios": [
       {
-        "condition": "Price hits TP1 ($45535.49)",
+        "condition": "Price hits TP1 ($48234.08)",
         "action": "Take 50% profit",
         "reason": "Lock in gains, reduce risk"
       },
       {
-        "condition": "Price hits TP2 ($44127.17)",
+        "condition": "Price hits TP2 ($49638.95)",
         "action": "Take remaining 50% profit",
         "reason": "Target hit, complete the trade"
       },
       {
-        "condition": "Price hits SL ($48352.11)",
+        "condition": "Price hits SL ($45424.32)",
         "action": "Exit immediately",
         "reason": "Stop-loss protects capital"
+      },
+      {
+        "condition": "No target hit after 7 days",
+        "action": "Close position",
+        "reason": "Time-based exit, opportunity cost"
       }
     ]
   },
   "ml_predictions": {
     "BTC": {
       "bilstm_score": 0.7,
-      "cnn_score": 0.0,
-      "ensemble_score": 0.35,
-      "action": "SELL",
-      "confidence": 0.65,
+      "cnn_score": 0.651,
+      "ensemble_score": 0.675,
+      "action": "BUY",
+      "confidence": 0.675,
       "trade_qualified": true
     }
   },
@@ -274,15 +279,15 @@
     "BTC": {
       "symbol": "BTCUSDT",
       "bars_used": 721,
-      "total_trades": 46,
-      "wins": 22,
+      "total_trades": 47,
+      "wins": 23,
       "losses": 24,
       "time_exits": 5,
-      "win_rate": 47.8,
-      "profit_factor": 1.97,
-      "avg_r": 0.448,
-      "total_r": 20.63,
-      "gross_r_win": 41.84,
+      "win_rate": 48.9,
+      "profit_factor": 2.15,
+      "avg_r": 0.52,
+      "total_r": 24.45,
+      "gross_r_win": 45.66,
       "gross_r_loss": 21.21,
       "trades": [
         {
