@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 4244.746162361144,
+  "cash": 5156.154317791871,
   "positions": {
     "BTC": {
       "asset": "BTC",
@@ -87,24 +87,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "XRP@4h": {
-      "asset": "XRP",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 1167.394167483778,
-      "avg_entry": 0.75543,
-      "opened": "2026-12-14T21:03:21.672848",
-      "tranches": 1,
-      "last_tranche_notional": 881.8845759422704,
-      "stop_loss": 0.774239,
-      "take_profit_1": 0.7281,
-      "take_profit_2": 0.7281,
-      "risk_distance": 0.018808999999999965,
-      "entry_conviction": 0.75,
-      "expected_hours": 15,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     },
     "ADA@4h": {
       "asset": "ADA",
@@ -6942,13 +6924,26 @@
       "opened": "2026-12-13T05:04:27.230365",
       "closed": "2026-12-14T20:15:47.200299",
       "holding_days": 1
+    },
+    {
+      "asset": "XRP",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "TAKE_PROFIT_2",
+      "successful": true,
+      "profitable": true,
+      "entry_price": 0.75543,
+      "exit_price": 0.728682,
+      "qty": 1167.39416748,
+      "tranches": 1,
+      "pnl": 31.22,
+      "return_pct": 3.54,
+      "opened": "2026-12-14T21:03:21.672848",
+      "closed": "2026-12-16T14:31:01.348139",
+      "holding_days": 1
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-17T10:15:44.353746",
-      "equity": 8785.17
-    },
     {
       "ts": "2026-11-17T11:03:55.766726",
       "equity": 8767.55
@@ -8944,6 +8939,10 @@
     {
       "ts": "2026-12-16T13:04:10.942478",
       "equity": 9181.03
+    },
+    {
+      "ts": "2026-12-16T14:31:04.618016",
+      "equity": 9182.28
     }
   ],
   "stats": {
@@ -8959,32 +8958,34 @@
         "avg_holding_days": 9.0
       },
       "INTRADAY_4H": {
-        "closed": 374,
-        "wins": 184,
+        "closed": 375,
+        "wins": 185,
         "losses": 190,
-        "win_rate": 49.2,
-        "profit_factor": 1.31,
-        "net_pnl": 521.33,
-        "open": 2,
+        "win_rate": 49.3,
+        "profit_factor": 1.33,
+        "net_pnl": 552.55,
+        "open": 1,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9181.03,
-    "cash": 4244.75,
-    "open_positions": 7,
-    "total_return_pct": -8.19,
-    "closed_trades": 397,
+    "equity": 9182.28,
+    "cash": 5156.15,
+    "open_positions": 6,
+    "total_return_pct": -8.18,
+    "closed_trades": 398,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
-    "wins": 196,
+    "wins": 197,
     "losses": 201,
-    "win_rate": 49.4,
-    "win_rate_basis": "196W/201L from 397 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 1.16,
-    "avg_win": 15.75,
+    "win_rate": 49.5,
+    "win_rate_basis": "197W/201L from 398 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.17,
+    "avg_win": 15.83,
     "avg_loss": -13.29,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "XRP@4h TP2 hit between full runs \u2014 closed (+31.22)"
+    ]
   }
 }
