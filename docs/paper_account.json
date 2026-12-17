@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 4319.25498113325,
+  "cash": 5075.421456658033,
   "positions": {
     "BTC": {
       "asset": "BTC",
@@ -87,24 +87,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "AVAX@4h": {
-      "asset": "AVAX",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 130.8796797994099,
-      "avg_entry": 5.854,
-      "opened": "2026-12-17T07:03:25.232072",
-      "tranches": 1,
-      "last_tranche_notional": 766.1696455457455,
-      "stop_loss": 5.913862,
-      "take_profit_1": 5.717,
-      "take_profit_2": 5.717,
-      "risk_distance": 0.05986199999999986,
-      "entry_conviction": 0.38,
-      "expected_hours": 8,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     },
     "LINK@4h": {
       "asset": "LINK",
@@ -7061,13 +7043,26 @@
       "opened": "2026-12-17T05:03:40.441855",
       "closed": "2026-12-17T07:45:49.188944",
       "holding_days": 0
+    },
+    {
+      "asset": "AVAX",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 5.854,
+      "exit_price": 5.918593,
+      "qty": 130.8796798,
+      "tranches": 1,
+      "pnl": -8.45,
+      "return_pct": -1.1,
+      "opened": "2026-12-17T07:03:25.232072",
+      "closed": "2026-12-17T11:06:48.209005",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-18T05:03:35.362358",
-      "equity": 8924.73
-    },
     {
       "ts": "2026-11-18T07:03:46.140587",
       "equity": 8953.76
@@ -9063,6 +9058,10 @@
     {
       "ts": "2026-12-17T11:03:35.120446",
       "equity": 9340.62
+    },
+    {
+      "ts": "2026-12-17T11:06:48.235252",
+      "equity": 9342.5
     }
   ],
   "stats": {
@@ -9078,32 +9077,34 @@
         "avg_holding_days": 9.0
       },
       "INTRADAY_4H": {
-        "closed": 381,
+        "closed": 382,
         "wins": 186,
-        "losses": 195,
-        "win_rate": 48.8,
-        "profit_factor": 1.3,
-        "net_pnl": 513.93,
-        "open": 2,
+        "losses": 196,
+        "win_rate": 48.7,
+        "profit_factor": 1.29,
+        "net_pnl": 505.48,
+        "open": 1,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9340.62,
-    "cash": 4319.25,
-    "open_positions": 7,
-    "total_return_pct": -6.59,
-    "closed_trades": 404,
+    "equity": 9342.5,
+    "cash": 5075.42,
+    "open_positions": 6,
+    "total_return_pct": -6.57,
+    "closed_trades": 405,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
     "wins": 198,
-    "losses": 206,
-    "win_rate": 49.0,
-    "win_rate_basis": "198W/206L from 404 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "losses": 207,
+    "win_rate": 48.9,
+    "win_rate_basis": "198W/207L from 405 closed trades (excl. 0 pre-fix + 4 corrupted)",
     "profit_factor": 1.15,
     "avg_win": 15.86,
-    "avg_loss": -13.26,
+    "avg_loss": -13.23,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "AVAX@4h stopped out between full runs (-8.45)"
+    ]
   }
 }
