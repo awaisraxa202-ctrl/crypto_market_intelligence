@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 4334.708331106082,
+  "cash": 5058.088311508575,
   "positions": {
     "BNB": {
       "asset": "BNB",
@@ -70,24 +70,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "XRP@4h": {
-      "asset": "XRP",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 926.6029320103771,
-      "avg_entry": 0.79095,
-      "opened": "2026-12-19T05:03:39.511221",
-      "tranches": 1,
-      "last_tranche_notional": 732.8965890736079,
-      "stop_loss": 0.798982,
-      "take_profit_1": 0.7768,
-      "take_profit_2": 0.7768,
-      "risk_distance": 0.008031999999999928,
-      "entry_conviction": 0.43,
-      "expected_hours": 6,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     },
     "DOGE@4h": {
       "asset": "DOGE",
@@ -7334,13 +7316,26 @@
       "opened": "2026-12-19T03:03:45.009293",
       "closed": "2026-12-19T07:10:24.081310",
       "holding_days": 0
+    },
+    {
+      "asset": "XRP",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 0.79095,
+      "exit_price": 0.799621,
+      "qty": 926.60293201,
+      "tranches": 1,
+      "pnl": -8.03,
+      "return_pct": -1.1,
+      "opened": "2026-12-19T05:03:39.511221",
+      "closed": "2026-12-19T08:15:51.642968",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-20T03:03:48.553770",
-      "equity": 8863.97
-    },
     {
       "ts": "2026-11-20T04:34:07.071812",
       "equity": 8802.55
@@ -9336,6 +9331,10 @@
     {
       "ts": "2026-12-19T07:10:24.107258",
       "equity": 9624.59
+    },
+    {
+      "ts": "2026-12-19T08:15:55.163942",
+      "equity": 9638.91
     }
   ],
   "stats": {
@@ -9351,36 +9350,34 @@
         "avg_holding_days": 9.2
       },
       "INTRADAY_4H": {
-        "closed": 396,
+        "closed": 397,
         "wins": 190,
-        "losses": 206,
-        "win_rate": 48.0,
-        "profit_factor": 1.25,
-        "net_pnl": 452.25,
-        "open": 3,
+        "losses": 207,
+        "win_rate": 47.9,
+        "profit_factor": 1.24,
+        "net_pnl": 444.22,
+        "open": 2,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9624.59,
-    "cash": 4334.71,
-    "open_positions": 7,
-    "total_return_pct": -3.75,
-    "closed_trades": 420,
+    "equity": 9638.91,
+    "cash": 5058.09,
+    "open_positions": 6,
+    "total_return_pct": -3.61,
+    "closed_trades": 421,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
     "wins": 203,
-    "losses": 217,
-    "win_rate": 48.3,
-    "win_rate_basis": "203W/217L from 420 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "losses": 218,
+    "win_rate": 48.2,
+    "win_rate_basis": "203W/218L from 421 closed trades (excl. 0 pre-fix + 4 corrupted)",
     "profit_factor": 1.16,
     "avg_win": 16.27,
-    "avg_loss": -13.1,
+    "avg_loss": -13.08,
     "dca_positions": 0,
     "last_events": [
-      "BNB@4h stopped out (-8.59)",
-      "DOGE \u26a14h OPENED SHORT 18041.810917 @ 0.0499 \u2192 0.04875 (~7h)",
-      "BNB \u26a14h OPENED SHORT 1.683835 @ 454.4500 \u2192 450 (~16h)"
+      "XRP@4h stopped out between full runs (-8.03)"
     ]
   }
 }
