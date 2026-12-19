@@ -1,25 +1,8 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 5783.686337191925,
+  "cash": 5761.9292562851015,
   "positions": {
-    "BTC": {
-      "asset": "BTC",
-      "trade_type": "SWING_DAILY",
-      "side": "SHORT",
-      "qty": 0.016762626373420013,
-      "avg_entry": 52921.9,
-      "opened": "2026-12-04T01:04:13.029931",
-      "tranches": 1,
-      "last_tranche_notional": 887.1100366714966,
-      "stop_loss": 59287.36,
-      "take_profit_1": 40190.99,
-      "take_profit_2": 27460.07,
-      "risk_distance": 6365.459999999999,
-      "entry_conviction": 0.38,
-      "expected_hours": 120,
-      "tp1_hit": false
-    },
     "BNB": {
       "asset": "BNB",
       "trade_type": "SWING_DAILY",
@@ -87,6 +70,24 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
+    },
+    "BNB@4h": {
+      "asset": "BNB",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "qty": 2.276057387378914,
+      "avg_entry": 446.9,
+      "opened": "2026-12-19T01:04:52.141871",
+      "tranches": 1,
+      "last_tranche_notional": 1017.1700464196366,
+      "stop_loss": 450.788475,
+      "take_profit_1": 436.25,
+      "take_profit_2": 436.25,
+      "risk_distance": 3.888475000000028,
+      "entry_conviction": 0.42,
+      "expected_hours": 9,
+      "tp1_hit": true,
+      "stop_moved_to_breakeven": false
     }
   },
   "closed_trades": [
@@ -7229,6 +7230,23 @@
       "opened": "2026-12-18T19:03:47.544294",
       "closed": "2026-12-19T00:45:50.527623",
       "holding_days": 0
+    },
+    {
+      "asset": "BTC",
+      "trade_type": "SWING_DAILY",
+      "side": "SHORT",
+      "reason": "TIME_EXIT",
+      "successful": false,
+      "profitable": "True",
+      "entry_price": 52921.9,
+      "exit_price": 46247.06808,
+      "qty": 0.01676263,
+      "tranches": 1,
+      "pnl": 111.89,
+      "return_pct": 12.61,
+      "opened": "2026-12-04T01:04:13.029931",
+      "closed": "2026-12-19T01:04:52.120738",
+      "holding_days": 15
     }
   ],
   "equity_curve": [
@@ -9229,21 +9247,21 @@
       "equity": 9424.24
     },
     {
-      "ts": "2026-12-19T00:58:50.305355",
-      "equity": 9417.64
+      "ts": "2026-12-19T01:04:52.141886",
+      "equity": 9640.81
     }
   ],
   "stats": {
     "by_type": {
       "SWING_DAILY": {
-        "closed": 23,
-        "wins": 12,
+        "closed": 24,
+        "wins": 13,
         "losses": 11,
-        "win_rate": 52.2,
-        "profit_factor": 0.9,
-        "net_pnl": -104.3,
-        "open": 5,
-        "avg_holding_days": 9.0
+        "win_rate": 54.2,
+        "profit_factor": 1.01,
+        "net_pnl": 7.59,
+        "open": 4,
+        "avg_holding_days": 9.2
       },
       "INTRADAY_4H": {
         "closed": 393,
@@ -9252,26 +9270,29 @@
         "win_rate": 48.3,
         "profit_factor": 1.27,
         "net_pnl": 483.54,
-        "open": 0,
+        "open": 1,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9417.64,
-    "cash": 5783.69,
+    "equity": 9640.81,
+    "cash": 5761.93,
     "open_positions": 5,
-    "total_return_pct": -5.82,
-    "closed_trades": 416,
+    "total_return_pct": -3.59,
+    "closed_trades": 417,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
-    "wins": 202,
+    "wins": 203,
     "losses": 214,
-    "win_rate": 48.6,
-    "win_rate_basis": "202W/214L from 416 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 1.13,
-    "avg_win": 15.8,
+    "win_rate": 48.7,
+    "win_rate_basis": "203W/214L from 417 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.17,
+    "avg_win": 16.27,
     "avg_loss": -13.14,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "BTC time-exited after 360h (expected ~120h) (+111.89)",
+      "BNB \u26a14h OPENED SHORT 2.276057 @ 446.9000 \u2192 436.25 (~9h)"
+    ]
   }
 }
