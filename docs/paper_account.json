@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 5761.9292562851015,
+  "cash": 6767.374411594375,
   "positions": {
     "BNB": {
       "asset": "BNB",
@@ -70,24 +70,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "BNB@4h": {
-      "asset": "BNB",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 2.276057387378914,
-      "avg_entry": 446.9,
-      "opened": "2026-12-19T01:04:52.141871",
-      "tranches": 1,
-      "last_tranche_notional": 1017.1700464196366,
-      "stop_loss": 450.788475,
-      "take_profit_1": 436.25,
-      "take_profit_2": 436.25,
-      "risk_distance": 3.888475000000028,
-      "entry_conviction": 0.42,
-      "expected_hours": 9,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     }
   },
   "closed_trades": [
@@ -7247,13 +7229,26 @@
       "opened": "2026-12-04T01:04:13.029931",
       "closed": "2026-12-19T01:04:52.120738",
       "holding_days": 15
+    },
+    {
+      "asset": "BNB",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 446.9,
+      "exit_price": 451.149106,
+      "qty": 2.27605739,
+      "tranches": 1,
+      "pnl": -9.67,
+      "return_pct": -0.95,
+      "opened": "2026-12-19T01:04:52.141871",
+      "closed": "2026-12-19T01:45:47.221772",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-19T21:06:49.785879",
-      "equity": 8859.93
-    },
     {
       "ts": "2026-11-19T21:30:54.931353",
       "equity": 8842.26
@@ -9249,6 +9244,10 @@
     {
       "ts": "2026-12-19T01:04:52.141886",
       "equity": 9640.81
+    },
+    {
+      "ts": "2026-12-19T01:45:47.248942",
+      "equity": 9665.7
     }
   ],
   "stats": {
@@ -9264,35 +9263,34 @@
         "avg_holding_days": 9.2
       },
       "INTRADAY_4H": {
-        "closed": 393,
+        "closed": 394,
         "wins": 190,
-        "losses": 203,
-        "win_rate": 48.3,
-        "profit_factor": 1.27,
-        "net_pnl": 483.54,
-        "open": 1,
+        "losses": 204,
+        "win_rate": 48.2,
+        "profit_factor": 1.26,
+        "net_pnl": 473.87,
+        "open": 0,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9640.81,
-    "cash": 5761.93,
-    "open_positions": 5,
-    "total_return_pct": -3.59,
-    "closed_trades": 417,
+    "equity": 9665.7,
+    "cash": 6767.37,
+    "open_positions": 4,
+    "total_return_pct": -3.34,
+    "closed_trades": 418,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
     "wins": 203,
-    "losses": 214,
-    "win_rate": 48.7,
-    "win_rate_basis": "203W/214L from 417 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "losses": 215,
+    "win_rate": 48.6,
+    "win_rate_basis": "203W/215L from 418 closed trades (excl. 0 pre-fix + 4 corrupted)",
     "profit_factor": 1.17,
     "avg_win": 16.27,
-    "avg_loss": -13.14,
+    "avg_loss": -13.12,
     "dca_positions": 0,
     "last_events": [
-      "BTC time-exited after 360h (expected ~120h) (+111.89)",
-      "BNB \u26a14h OPENED SHORT 2.276057 @ 446.9000 \u2192 436.25 (~9h)"
+      "BNB@4h stopped out between full runs (-9.67)"
     ]
   }
 }
