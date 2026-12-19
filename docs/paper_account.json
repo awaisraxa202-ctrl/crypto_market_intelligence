@@ -1,42 +1,8 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 5021.179023926204,
+  "cash": 6220.701786193329,
   "positions": {
-    "LINK": {
-      "asset": "LINK",
-      "trade_type": "SWING_DAILY",
-      "side": "SHORT",
-      "qty": 90.40263632814421,
-      "avg_entry": 7.46,
-      "opened": "2026-12-04T23:03:54.790591",
-      "tranches": 1,
-      "last_tranche_notional": 674.4036670079558,
-      "stop_loss": 8.66194,
-      "take_profit_1": 5.04967,
-      "take_profit_2": 2.64148,
-      "risk_distance": 1.2019399999999996,
-      "entry_conviction": 0.4,
-      "expected_hours": 120,
-      "tp1_hit": false
-    },
-    "AVAX": {
-      "asset": "AVAX",
-      "trade_type": "SWING_DAILY",
-      "side": "SHORT",
-      "qty": 122.32327810540438,
-      "avg_entry": 5.4,
-      "opened": "2026-12-04T23:03:54.790610",
-      "tranches": 1,
-      "last_tranche_notional": 660.5457017691837,
-      "stop_loss": 6.28829,
-      "take_profit_1": 3.62643,
-      "take_profit_2": 1.85186,
-      "risk_distance": 0.8882899999999996,
-      "entry_conviction": 0.4,
-      "expected_hours": 120,
-      "tp1_hit": false
-    },
     "ETH": {
       "asset": "ETH",
       "trade_type": "SWING_DAILY",
@@ -7385,13 +7351,43 @@
       "opened": "2026-12-19T18:00:22.831753",
       "closed": "2026-12-19T21:15:54.694637",
       "holding_days": 0
+    },
+    {
+      "asset": "LINK",
+      "trade_type": "SWING_DAILY",
+      "side": "SHORT",
+      "reason": "TIME_EXIT",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 7.46,
+      "exit_price": 7.909513,
+      "qty": 90.40263633,
+      "tranches": 1,
+      "pnl": -40.64,
+      "return_pct": -6.03,
+      "opened": "2026-12-04T23:03:54.790591",
+      "closed": "2026-12-19T23:06:36.428317",
+      "holding_days": 15
+    },
+    {
+      "asset": "AVAX",
+      "trade_type": "SWING_DAILY",
+      "side": "SHORT",
+      "reason": "TIME_EXIT",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 5.4,
+      "exit_price": 6.150917,
+      "qty": 122.32327811,
+      "tranches": 1,
+      "pnl": -91.85,
+      "return_pct": -13.91,
+      "opened": "2026-12-04T23:03:54.790610",
+      "closed": "2026-12-19T23:06:39.859433",
+      "holding_days": 15
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-20T21:04:05.192632",
-      "equity": 8772.58
-    },
     {
       "ts": "2026-11-20T22:27:02.396795",
       "equity": 8836.84
@@ -9387,19 +9383,23 @@
     {
       "ts": "2026-12-19T23:03:33.497089",
       "equity": 9694.61
+    },
+    {
+      "ts": "2026-12-19T23:06:53.626770",
+      "equity": 9426.53
     }
   ],
   "stats": {
     "by_type": {
       "SWING_DAILY": {
-        "closed": 25,
+        "closed": 27,
         "wins": 14,
-        "losses": 11,
-        "win_rate": 56.0,
-        "profit_factor": 1.06,
-        "net_pnl": 56.11,
-        "open": 3,
-        "avg_holding_days": 9.5
+        "losses": 13,
+        "win_rate": 51.9,
+        "profit_factor": 0.93,
+        "net_pnl": -76.38,
+        "open": 1,
+        "avg_holding_days": 9.9
       },
       "INTRADAY_4H": {
         "closed": 399,
@@ -9412,24 +9412,25 @@
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9694.61,
-    "cash": 5021.18,
-    "open_positions": 6,
-    "total_return_pct": -3.05,
-    "closed_trades": 424,
+    "equity": 9426.53,
+    "cash": 6220.7,
+    "open_positions": 4,
+    "total_return_pct": -5.73,
+    "closed_trades": 426,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
     "wins": 205,
-    "losses": 219,
-    "win_rate": 48.3,
-    "win_rate_basis": "205W/219L from 424 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 1.18,
+    "losses": 221,
+    "win_rate": 48.1,
+    "win_rate_basis": "205W/221L from 426 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.12,
     "avg_win": 16.38,
-    "avg_loss": -13.05,
+    "avg_loss": -13.53,
     "dca_positions": 0,
     "last_events": [
-      "BNB \u26a14h OPENED SHORT 1.952731 @ 453.9300 \u2192 450 (~10h)"
+      "LINK time-exited between full runs after 360h (-40.64)",
+      "AVAX time-exited between full runs after 360h (-91.85)"
     ]
   }
 }
