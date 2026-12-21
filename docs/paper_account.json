@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 6511.676754355274,
+  "cash": 7619.761679531666,
   "positions": {
     "ETH": {
       "asset": "ETH",
@@ -19,24 +19,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "LINK@4h": {
-      "asset": "LINK",
-      "trade_type": "INTRADAY_4H",
-      "side": "LONG",
-      "qty": 143.42483102999265,
-      "avg_entry": 7.82362,
-      "opened": "2026-12-21T00:50:33.167753",
-      "tranches": 1,
-      "last_tranche_notional": 1122.101376542871,
-      "stop_loss": 7.747574,
-      "take_profit_1": 8.0231,
-      "take_profit_2": 8.0231,
-      "risk_distance": 0.07604599999999984,
-      "entry_conviction": 0.45,
-      "expected_hours": 9,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     },
     "BTC@4h": {
       "asset": "BTC",
@@ -7452,13 +7434,26 @@
       "opened": "2026-12-21T00:50:33.167737",
       "closed": "2026-12-21T02:45:36.716740",
       "holding_days": 0
+    },
+    {
+      "asset": "LINK",
+      "trade_type": "INTRADAY_4H",
+      "side": "LONG",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 7.82362,
+      "exit_price": 7.741376,
+      "qty": 143.42483103,
+      "tranches": 1,
+      "pnl": -11.8,
+      "return_pct": -1.05,
+      "opened": "2026-12-21T00:50:33.167753",
+      "closed": "2026-12-21T10:00:58.815400",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-22T15:04:04.076890",
-      "equity": 9054.07
-    },
     {
       "ts": "2026-11-22T15:30:52.130557",
       "equity": 9030.92
@@ -9454,6 +9449,10 @@
     {
       "ts": "2026-12-21T09:03:26.201208",
       "equity": 9400.49
+    },
+    {
+      "ts": "2026-12-21T10:01:02.599567",
+      "equity": 9396.1
     }
   ],
   "stats": {
@@ -9469,34 +9468,34 @@
         "avg_holding_days": 9.9
       },
       "INTRADAY_4H": {
-        "closed": 404,
+        "closed": 405,
         "wins": 195,
-        "losses": 209,
-        "win_rate": 48.3,
-        "profit_factor": 1.26,
-        "net_pnl": 481.26,
-        "open": 2,
+        "losses": 210,
+        "win_rate": 48.1,
+        "profit_factor": 1.25,
+        "net_pnl": 469.46,
+        "open": 1,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9400.49,
-    "cash": 6511.68,
-    "open_positions": 3,
-    "total_return_pct": -6.0,
-    "closed_trades": 431,
+    "equity": 9396.1,
+    "cash": 7619.76,
+    "open_positions": 2,
+    "total_return_pct": -6.04,
+    "closed_trades": 432,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
     "wins": 209,
-    "losses": 222,
-    "win_rate": 48.5,
-    "win_rate_basis": "209W/222L from 431 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "losses": 223,
+    "win_rate": 48.4,
+    "win_rate_basis": "209W/223L from 432 closed trades (excl. 0 pre-fix + 4 corrupted)",
     "profit_factor": 1.13,
     "avg_win": 16.3,
-    "avg_loss": -13.52,
+    "avg_loss": -13.51,
     "dca_positions": 0,
     "last_events": [
-      "BTC \u26a14h OPENED SHORT 0.025355 @ 45338.0000 \u2192 45000 (~7h)"
+      "LINK@4h stopped out between full runs (-11.80)"
     ]
   }
 }
