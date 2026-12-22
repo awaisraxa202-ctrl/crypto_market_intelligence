@@ -1,45 +1,8 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 7071.736718579267,
-  "positions": {
-    "BTC@4h": {
-      "asset": "BTC",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 0.022108674756368282,
-      "avg_entry": 45505.6,
-      "opened": "2026-12-22T09:05:19.814209",
-      "tranches": 1,
-      "last_tranche_notional": 1006.0685099933925,
-      "stop_loss": 45966.246556,
-      "take_profit_1": 44569.1,
-      "take_profit_2": 44569.1,
-      "risk_distance": 460.6465559999997,
-      "entry_conviction": 0.45,
-      "expected_hours": 7,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
-    },
-    "BNB@4h": {
-      "asset": "BNB",
-      "trade_type": "INTRADAY_4H",
-      "side": "SHORT",
-      "qty": 2.8253160464224005,
-      "avg_entry": 441.86,
-      "opened": "2026-12-22T19:03:57.606687",
-      "tranches": 1,
-      "last_tranche_notional": 1248.3941482722018,
-      "stop_loss": 445.286064,
-      "take_profit_1": 437.15,
-      "take_profit_2": 437.15,
-      "risk_distance": 3.4260639999999967,
-      "entry_conviction": 0.75,
-      "expected_hours": 5,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
-    }
-  },
+  "cash": 9299.96362480381,
+  "positions": {},
   "closed_trades": [
     {
       "asset": "ETH",
@@ -7707,13 +7670,43 @@
       "opened": "2026-12-22T09:05:19.814222",
       "closed": "2026-12-22T17:31:04.116790",
       "holding_days": 0
+    },
+    {
+      "asset": "BTC",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 45505.6,
+      "exit_price": 46003.019553,
+      "qty": 0.02210867,
+      "tranches": 1,
+      "pnl": -11.0,
+      "return_pct": -1.09,
+      "opened": "2026-12-22T09:05:19.814209",
+      "closed": "2026-12-22T20:30:43.023584",
+      "holding_days": 0
+    },
+    {
+      "asset": "BNB",
+      "trade_type": "INTRADAY_4H",
+      "side": "SHORT",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 441.86,
+      "exit_price": 445.642293,
+      "qty": 2.82531605,
+      "tranches": 1,
+      "pnl": -10.69,
+      "return_pct": -0.86,
+      "opened": "2026-12-22T19:03:57.606687",
+      "closed": "2026-12-22T20:30:46.429574",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-24T03:33:36.399064",
-      "equity": 9057.67
-    },
     {
       "ts": "2026-11-24T05:04:21.308726",
       "equity": 9108.18
@@ -9709,6 +9702,10 @@
     {
       "ts": "2026-12-22T20:06:31.994078",
       "equity": 9333.11
+    },
+    {
+      "ts": "2026-12-22T20:30:46.451024",
+      "equity": 9299.96
     }
   ],
   "stats": {
@@ -9724,32 +9721,35 @@
         "avg_holding_days": 10.1
       },
       "INTRADAY_4H": {
-        "closed": 419,
+        "closed": 421,
         "wins": 203,
-        "losses": 216,
-        "win_rate": 48.4,
-        "profit_factor": 1.26,
-        "net_pnl": 512.01,
-        "open": 2,
+        "losses": 218,
+        "win_rate": 48.2,
+        "profit_factor": 1.25,
+        "net_pnl": 490.32,
+        "open": 0,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9333.11,
-    "cash": 7071.74,
-    "open_positions": 2,
-    "total_return_pct": -6.67,
-    "closed_trades": 447,
+    "equity": 9299.96,
+    "cash": 9299.96,
+    "open_positions": 0,
+    "total_return_pct": -7.0,
+    "closed_trades": 449,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
     "wins": 217,
-    "losses": 230,
-    "win_rate": 48.5,
-    "win_rate_basis": "217W/230L from 447 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 1.13,
+    "losses": 232,
+    "win_rate": 48.3,
+    "win_rate_basis": "217W/232L from 449 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.12,
     "avg_win": 16.22,
-    "avg_loss": -13.52,
+    "avg_loss": -13.49,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "BTC@4h stopped out between full runs (-11.00)",
+      "BNB@4h stopped out between full runs (-10.69)"
+    ]
   }
 }
