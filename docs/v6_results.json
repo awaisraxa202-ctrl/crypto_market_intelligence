@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-23T01:53:02.764516",
-  "imbalance": 0.601,
+  "timestamp": "2026-12-23T03:06:47.010961",
+  "imbalance": 0.345,
   "regime": {
     "regime": "UNKNOWN_UNCERTAINTY",
     "description": "Trade policy uncertainty unavailable \u2014 regime not determined",
@@ -15,115 +15,117 @@
   },
   "ml_signal": {
     "bilstm_score": 0.7,
-    "cnn_score": 0.601,
-    "ensemble_score": 0.65,
-    "action": "BUY",
-    "confidence": 0.65,
-    "trade_qualified": true
+    "cnn_score": 0.317,
+    "ensemble_score": 0.508,
+    "action": "HOLD",
+    "confidence": 0.508,
+    "trade_qualified": false
   },
   "big_trade": {
-    "position_size": 0.1935,
-    "risk_pct": 3.65,
-    "target_movement": 1886.0123999999998,
-    "trade_type": "BIG"
+    "position_size": 0,
+    "risk_pct": 0,
+    "target_movement": 0,
+    "trade_type": "BIG",
+    "gated_reason": "not trade_qualified (action=HOLD)"
   },
   "small_trade": {
-    "position_size": 0.175,
-    "risk_pct": 0.83,
-    "target_movement": 471.50309999999996,
-    "trade_type": "SMALL"
+    "position_size": 0,
+    "risk_pct": 0,
+    "target_movement": 0,
+    "trade_type": "SMALL",
+    "gated_reason": "not trade_qualified (action=HOLD)"
   },
   "explanation": {
     "asset": "BTC",
-    "signal": "BUY",
-    "confidence": 0.65,
+    "signal": "HOLD",
+    "confidence": 0.508,
     "summary": "HOLD BTC \u2014 Mixed signals. Wait for clarity.",
     "factors": [
-      "\u2705 order_book: Bullish order book imbalance",
+      "\u274c order_book: Order book data unavailable",
       "\u274c onchain: NVT ratio normal",
       "\u2705 sentiment: Fear & Greed in buy zone"
     ],
-    "historical_evidence": "Similar setups have shown a 40% win rate across 10 comparable past conditions.",
+    "historical_evidence": "Similar setups have shown a 30% win rate across 10 comparable past conditions.",
     "historical_trades": [
       {
         "date": "2026-02-20",
-        "similarity": 96.3,
-        "future_5d_return": -0.05,
-        "rsi": 41.5,
-        "price_vs_sma50": -0.1732
-      },
-      {
-        "date": "2026-02-22",
-        "similarity": 95.9,
-        "future_5d_return": -2.62,
-        "rsi": 39.7,
-        "price_vs_sma50": -0.1687
+        "similarity": 96.1,
+        "future_5d_return": -0.03,
+        "rsi": 41.6,
+        "price_vs_sma50": -0.1728
       },
       {
         "date": "2026-02-28",
-        "similarity": 95.9,
-        "future_5d_return": 5.85,
-        "rsi": 41.2,
-        "price_vs_sma50": -0.1443
+        "similarity": 95.6,
+        "future_5d_return": 5.81,
+        "rsi": 41.4,
+        "price_vs_sma50": -0.1434
+      },
+      {
+        "date": "2026-02-22",
+        "similarity": 95.5,
+        "future_5d_return": -2.58,
+        "rsi": 39.7,
+        "price_vs_sma50": -0.1684
       },
       {
         "date": "2026-02-21",
-        "similarity": 95.1,
-        "future_5d_return": -0.72,
-        "rsi": 45.2,
-        "price_vs_sma50": -0.1693
+        "similarity": 94.9,
+        "future_5d_return": -0.74,
+        "rsi": 45.3,
+        "price_vs_sma50": -0.1687
       },
       {
         "date": "2026-06-15",
-        "similarity": 94.9,
-        "future_5d_return": -3.06,
-        "rsi": 37.1,
+        "similarity": 94.6,
+        "future_5d_return": -3.07,
+        "rsi": 37.2,
         "price_vs_sma50": -0.1003
       },
       {
         "date": "2026-03-01",
-        "similarity": 94.6,
-        "future_5d_return": 3.55,
-        "rsi": 40.7,
-        "price_vs_sma50": -0.1543
-      },
-      {
-        "date": "2026-02-15",
-        "similarity": 94.5,
-        "future_5d_return": -1.18,
-        "rsi": 38.8,
-        "price_vs_sma50": -0.1837
-      },
-      {
-        "date": "2026-02-18",
         "similarity": 94.4,
-        "future_5d_return": -2.72,
-        "rsi": 39.3,
-        "price_vs_sma50": -0.2002
-      },
-      {
-        "date": "2026-02-27",
-        "similarity": 94.4,
-        "future_5d_return": 10.31,
-        "rsi": 40.7,
-        "price_vs_sma50": -0.1634
+        "future_5d_return": 3.62,
+        "rsi": 40.8,
+        "price_vs_sma50": -0.1539
       },
       {
         "date": "2026-03-06",
         "similarity": 94.4,
-        "future_5d_return": 3.05,
-        "rsi": 50.2,
-        "price_vs_sma50": -0.096
+        "future_5d_return": 3.04,
+        "rsi": 50.3,
+        "price_vs_sma50": -0.0951
+      },
+      {
+        "date": "2026-02-15",
+        "similarity": 94.3,
+        "future_5d_return": -1.14,
+        "rsi": 38.8,
+        "price_vs_sma50": -0.1835
+      },
+      {
+        "date": "2026-03-03",
+        "similarity": 94.3,
+        "future_5d_return": -3.45,
+        "rsi": 52.3,
+        "price_vs_sma50": -0.1103
+      },
+      {
+        "date": "2026-02-18",
+        "similarity": 94.2,
+        "future_5d_return": -2.71,
+        "rsi": 39.5,
+        "price_vs_sma50": -0.1999
       }
     ],
-    "risk_warning": "\u2705 Moderate confidence. Standard position size recommended.",
+    "risk_warning": "\u26a0\ufe0f Low confidence trade. Reduce position size by 50%.",
     "trader_comment": "No clear directional bias. Patience is key.",
-    "historical_win_rate": 40.0
+    "historical_win_rate": 30.0
   },
   "narrative": {
     "date": "December 23, 2026",
     "macro": "Macro Regime: UNKNOWN_UNCERTAINTY \u2014 Trade policy uncertainty unavailable \u2014 regime not determined",
-    "technicals": "Order book shows bullish imbalance. More buy orders than sell orders.",
+    "technicals": "Order book shows bearish imbalance. More sell orders than buy orders.",
     "sentiment": "Extreme Fear \u2014 Contrarian buying opportunity.",
     "upcoming_events": "Next event: Jobs Report on 2027-01-01 (Impact: MEDIUM)",
     "trader_comment": "Market is in a consolidation phase. Watch for breakout."
@@ -131,9 +133,9 @@
   "macro_data": {
     "fed_trend": "NOT_CONFIGURED",
     "fed_label": "FRED_API_KEY not configured",
-    "dxy": 106.16,
+    "dxy": 106.21,
     "dxy_trend": "RISING",
-    "dxy_label": "RISING (106.16)",
+    "dxy_label": "RISING (106.21)",
     "vix": 17.35,
     "vix_level": "MEDIUM",
     "vix_label": "ELEVATED (17.35)",
@@ -181,8 +183,8 @@
   ],
   "event_risk": {
     "expected_move": "\u00b11.5%",
-    "expected_range_low": 46472.08,
-    "expected_range_high": 47887.48,
+    "expected_range_low": 46613.35,
+    "expected_range_high": 48033.05,
     "direction": "UNCERTAIN",
     "recommendation": "Monitor the event",
     "event": {
@@ -223,723 +225,662 @@
     "source": "yfinance spot BTC ETFs (proxy, not true creation/redemption flow)"
   },
   "onchain": {
-    "mvrv_zscore": -1.742,
-    "miner_reserves": 317262989.0,
-    "nvt_ratio": 27.17,
+    "mvrv_zscore": -1.723,
+    "miner_reserves": 313935395.0,
+    "nvt_ratio": 26.74,
     "hashrate_trend": "RISING",
     "mvrv_is_proxy": true,
     "miner_reserves_trend": "RISING",
     "hashrate_source": "mempool.space (blockchain.info unavailable)"
   },
   "exit_strategy": {
-    "entry": 47150.31,
-    "signal": "LONG",
-    "current_price": 47621.8131,
-    "scenarios": [
-      {
-        "condition": "Price hits TP1 ($48564.82)",
-        "action": "Take 50% profit",
-        "reason": "Lock in gains, reduce risk"
-      },
-      {
-        "condition": "Price hits TP2 ($49979.33)",
-        "action": "Take remaining 50% profit",
-        "reason": "Target hit, complete the trade"
-      },
-      {
-        "condition": "Price hits SL ($45735.80)",
-        "action": "Exit immediately",
-        "reason": "Stop-loss protects capital"
-      },
-      {
-        "condition": "No target hit after 7 days",
-        "action": "Close position",
-        "reason": "Time-based exit, opportunity cost"
-      }
-    ]
+    "entry": 47356.2,
+    "signal": "NO TRADE",
+    "current_price": 47829.761999999995,
+    "scenarios": []
   },
   "ml_predictions": {
     "BTC": {
       "bilstm_score": 0.7,
-      "cnn_score": 0.601,
-      "ensemble_score": 0.65,
-      "action": "BUY",
-      "confidence": 0.65,
-      "trade_qualified": true
+      "cnn_score": 0.317,
+      "ensemble_score": 0.508,
+      "action": "HOLD",
+      "confidence": 0.508,
+      "trade_qualified": false
     }
   },
   "order_book_history_depth": 1,
   "backtest_results": {
     "BTC": {
       "symbol": "BTCUSDT",
-      "bars_used": 1000,
-      "total_trades": 60,
-      "wins": 25,
-      "losses": 35,
-      "time_exits": 6,
-      "win_rate": 41.7,
-      "profit_factor": 1.58,
-      "avg_r": 0.311,
-      "total_r": 18.63,
-      "gross_r_win": 50.83,
-      "gross_r_loss": 32.19,
+      "bars_used": 721,
+      "total_trades": 44,
+      "wins": 22,
+      "losses": 22,
+      "time_exits": 4,
+      "win_rate": 50.0,
+      "profit_factor": 2.26,
+      "avg_r": 0.55,
+      "total_r": 24.22,
+      "gross_r_win": 43.43,
+      "gross_r_loss": 19.21,
       "trades": [
         {
-          "side": "SHORT",
-          "entry": 64182.0,
-          "exit": 64434.2022,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 2
-        },
-        {
-          "side": "SHORT",
-          "entry": 64557.0,
-          "exit": 64783.5985,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 2
-        },
-        {
-          "side": "SHORT",
-          "entry": 64554.01,
-          "exit": 64811.3146,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
           "side": "LONG",
-          "entry": 64901.59,
-          "exit": 65290.9995,
-          "reason": "TARGET",
-          "r_multiple": 2.17,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 65125.98,
-          "exit": 64914.73,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 64045.7,
-          "exit": 63771.3486,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 4
-        },
-        {
-          "side": "SHORT",
-          "entry": 63536.0,
-          "exit": 64208.3511,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 3
-        },
-        {
-          "side": "SHORT",
-          "entry": 63130.0,
-          "exit": 63289.0984,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 3
-        },
-        {
-          "side": "SHORT",
-          "entry": 63108.81,
-          "exit": 63249.1735,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "SHORT",
-          "entry": 64200.0,
-          "exit": 64591.561,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 5
-        },
-        {
-          "side": "LONG",
-          "entry": 76933.02,
-          "exit": 77722.12,
-          "reason": "TARGET",
-          "r_multiple": 1.42,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 78823.63,
-          "exit": 78452.8452,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 77682.0,
-          "exit": 78760.68,
-          "reason": "TARGET",
-          "r_multiple": 2.62,
-          "held_bars": 2
-        },
-        {
-          "side": "LONG",
-          "entry": 78315.43,
-          "exit": 78966.76,
-          "reason": "TARGET",
-          "r_multiple": 1.58,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 77312.0,
-          "exit": 76871.7969,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 77563.5,
-          "exit": 77121.7919,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 77288.98,
-          "exit": 78310.71,
-          "reason": "TARGET",
-          "r_multiple": 2.31,
-          "held_bars": 5
-        },
-        {
-          "side": "LONG",
-          "entry": 79609.28,
-          "exit": 79397.83,
+          "entry": 79618.5,
+          "exit": 79380.8,
           "reason": "TIME_EXIT",
-          "r_multiple": -0.22,
+          "r_multiple": -0.24,
+          "held_bars": 10
+        },
+        {
+          "side": "SHORT",
+          "entry": 78438.1,
+          "exit": 78854.2,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 78631.5,
+          "exit": 78973.064,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 78576.6,
+          "exit": 78105.1404,
+          "reason": "TARGET",
+          "r_multiple": 1.22,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 77104.6,
+          "exit": 76641.9724,
+          "reason": "TARGET",
+          "r_multiple": 1.28,
+          "held_bars": 3
+        },
+        {
+          "side": "SHORT",
+          "entry": 77106.2,
+          "exit": 76643.5628,
+          "reason": "TARGET",
+          "r_multiple": 1.29,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 77657.0,
+          "exit": 77191.058,
+          "reason": "TARGET",
+          "r_multiple": 1.21,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 77993.0,
+          "exit": 78411.3671,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
+        },
+        {
+          "side": "LONG",
+          "entry": 84500.0,
+          "exit": 82905.1508,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 3
+        },
+        {
+          "side": "LONG",
+          "entry": 84395.8,
+          "exit": 84164.6,
+          "reason": "TIME_EXIT",
+          "r_multiple": -0.14,
           "held_bars": 10
         },
         {
           "side": "LONG",
-          "entry": 79277.43,
-          "exit": 78929.358,
+          "entry": 83319.8,
+          "exit": 82933.7013,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
         },
         {
           "side": "LONG",
-          "entry": 78234.94,
-          "exit": 77842.5432,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 3
-        },
-        {
-          "side": "SHORT",
-          "entry": 77278.73,
-          "exit": 76815.0576,
+          "entry": 83062.3,
+          "exit": 84479.0,
           "reason": "TARGET",
-          "r_multiple": 1.35,
-          "held_bars": 2
-        },
-        {
-          "side": "SHORT",
-          "entry": 77134.83,
-          "exit": 76672.021,
-          "reason": "TARGET",
-          "r_multiple": 1.25,
-          "held_bars": 1
-        },
-        {
-          "side": "SHORT",
-          "entry": 77798.01,
-          "exit": 78278.7563,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 84518.0,
-          "exit": 82917.5936,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 3
-        },
-        {
-          "side": "LONG",
-          "entry": 84418.0,
-          "exit": 84176.0,
-          "reason": "TIME_EXIT",
-          "r_multiple": -0.15,
-          "held_bars": 10
-        },
-        {
-          "side": "LONG",
-          "entry": 83338.6,
-          "exit": 82954.5486,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 83082.54,
-          "exit": 84501.16,
-          "reason": "TARGET",
-          "r_multiple": 3.57,
+          "r_multiple": 3.37,
           "held_bars": 6
         },
         {
           "side": "LONG",
-          "entry": 83068.0,
-          "exit": 84501.16,
+          "entry": 83050.9,
+          "exit": 84479.0,
           "reason": "TARGET",
           "r_multiple": 3.21,
           "held_bars": 5
         },
         {
           "side": "LONG",
-          "entry": 84753.56,
-          "exit": 85262.0814,
+          "entry": 84740.0,
+          "exit": 85248.44,
           "reason": "TARGET",
-          "r_multiple": 1.39,
+          "r_multiple": 1.41,
           "held_bars": 2
         },
         {
           "side": "LONG",
-          "entry": 85720.65,
-          "exit": 85174.24,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 2
-        },
-        {
-          "side": "LONG",
-          "entry": 83740.15,
-          "exit": 83206.9537,
+          "entry": 85617.5,
+          "exit": 84965.7,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
         },
         {
           "side": "LONG",
-          "entry": 83434.68,
-          "exit": 83047.1572,
+          "entry": 83710.1,
+          "exit": 83237.9153,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
+        },
+        {
+          "side": "LONG",
+          "entry": 83380.6,
+          "exit": 82930.7355,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
         },
         {
           "side": "SHORT",
-          "entry": 82884.0,
-          "exit": 83908.89,
+          "entry": 82809.9,
+          "exit": 83801.5,
           "reason": "TIME_EXIT",
-          "r_multiple": -0.79,
+          "r_multiple": -0.77,
           "held_bars": 11
         },
         {
           "side": "SHORT",
-          "entry": 83870.89,
-          "exit": 82209.2,
+          "entry": 83769.8,
+          "exit": 82154.7,
           "reason": "TARGET",
-          "r_multiple": 4.05,
+          "r_multiple": 3.95,
           "held_bars": 7
         },
         {
           "side": "SHORT",
-          "entry": 81880.82,
-          "exit": 81389.5351,
+          "entry": 81772.2,
+          "exit": 81281.5668,
           "reason": "TARGET",
           "r_multiple": 1.26,
           "held_bars": 1
         },
         {
           "side": "SHORT",
-          "entry": 81567.39,
-          "exit": 81952.231,
+          "entry": 81454.5,
+          "exit": 81838.5462,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
         },
         {
           "side": "SHORT",
-          "entry": 82617.68,
-          "exit": 83036.118,
+          "entry": 82514.0,
+          "exit": 82932.5518,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
         },
         {
           "side": "SHORT",
-          "entry": 83028.15,
-          "exit": 83432.2554,
+          "entry": 82936.1,
+          "exit": 83340.5541,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 2
         },
         {
           "side": "SHORT",
-          "entry": 81416.09,
-          "exit": 81822.8654,
+          "entry": 81449.9,
+          "exit": 81846.9383,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
         },
         {
           "side": "SHORT",
-          "entry": 81579.52,
-          "exit": 81976.3515,
+          "entry": 81584.7,
+          "exit": 81095.1918,
+          "reason": "TARGET",
+          "r_multiple": 1.26,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 80418.6,
+          "exit": 80765.848,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 81683.4,
+          "exit": 81085.0,
+          "reason": "TARGET",
+          "r_multiple": 1.38,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 78372.3,
+          "exit": 78804.2507,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 80440.8,
+          "exit": 79673.3,
+          "reason": "TARGET",
+          "r_multiple": 1.5,
+          "held_bars": 3
+        },
+        {
+          "side": "SHORT",
+          "entry": 75806.3,
+          "exit": 75827.8,
+          "reason": "TIME_EXIT",
+          "r_multiple": -0.06,
+          "held_bars": 3
+        },
+        {
+          "side": "SHORT",
+          "entry": 75827.8,
+          "exit": 75372.8332,
+          "reason": "TARGET",
+          "r_multiple": 1.44,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 74789.5,
+          "exit": 73444.3,
+          "reason": "TARGET",
+          "r_multiple": 1.29,
+          "held_bars": 4
+        },
+        {
+          "side": "SHORT",
+          "entry": 74334.9,
+          "exit": 73650.0,
+          "reason": "TARGET",
+          "r_multiple": 1.24,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 64924.4,
+          "exit": 64065.9,
+          "reason": "TARGET",
+          "r_multiple": 1.21,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 64877.0,
+          "exit": 64065.9,
+          "reason": "TARGET",
+          "r_multiple": 1.28,
+          "held_bars": 2
+        },
+        {
+          "side": "SHORT",
+          "entry": 60265.7,
+          "exit": 58087.2,
+          "reason": "TARGET",
+          "r_multiple": 1.49,
+          "held_bars": 8
+        },
+        {
+          "side": "SHORT",
+          "entry": 61320.9,
+          "exit": 61882.8103,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 61577.2,
+          "exit": 59362.8,
+          "reason": "TARGET",
+          "r_multiple": 4.14,
+          "held_bars": 4
+        },
+        {
+          "side": "SHORT",
+          "entry": 60490.8,
+          "exit": 61051.3283,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 61155.9,
+          "exit": 59362.8,
+          "reason": "TARGET",
+          "r_multiple": 2.78,
+          "held_bars": 6
         }
       ],
       "error": null
     },
     "ETH": {
       "symbol": "ETHUSDT",
-      "bars_used": 1000,
-      "total_trades": 52,
-      "wins": 26,
-      "losses": 26,
-      "time_exits": 8,
-      "win_rate": 50.0,
-      "profit_factor": 1.95,
-      "avg_r": 0.432,
-      "total_r": 22.48,
-      "gross_r_win": 46.04,
-      "gross_r_loss": 23.56,
+      "bars_used": 721,
+      "total_trades": 35,
+      "wins": 19,
+      "losses": 16,
+      "time_exits": 6,
+      "win_rate": 54.3,
+      "profit_factor": 2.32,
+      "avg_r": 0.533,
+      "total_r": 18.66,
+      "gross_r_win": 32.8,
+      "gross_r_loss": 14.14,
       "trades": [
         {
-          "side": "LONG",
-          "entry": 1880.67,
-          "exit": 1856.0169,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 2
-        },
-        {
-          "side": "LONG",
-          "entry": 1861.81,
-          "exit": 1856.02,
-          "reason": "TIME_EXIT",
-          "r_multiple": -0.45,
-          "held_bars": 3
-        },
-        {
-          "side": "LONG",
-          "entry": 1856.02,
-          "exit": 1877.33,
-          "reason": "TARGET",
-          "r_multiple": 1.98,
-          "held_bars": 4
-        },
-        {
-          "side": "LONG",
-          "entry": 1885.87,
-          "exit": 1929.0,
-          "reason": "TARGET",
-          "r_multiple": 1.81,
-          "held_bars": 2
-        },
-        {
-          "side": "LONG",
-          "entry": 1881.38,
-          "exit": 1929.0,
-          "reason": "TARGET",
-          "r_multiple": 1.81,
-          "held_bars": 4
-        },
-        {
-          "side": "LONG",
-          "entry": 1922.23,
-          "exit": 1907.6729,
+          "side": "SHORT",
+          "entry": 2504.91,
+          "exit": 2524.1552,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
         },
         {
           "side": "LONG",
-          "entry": 1915.26,
-          "exit": 1900.5414,
+          "entry": 2484.92,
+          "exit": 2504.88,
+          "reason": "TARGET",
+          "r_multiple": 1.3,
+          "held_bars": 1
+        },
+        {
+          "side": "LONG",
+          "entry": 2440.15,
+          "exit": 2498.97,
+          "reason": "TARGET",
+          "r_multiple": 3.58,
+          "held_bars": 5
+        },
+        {
+          "side": "LONG",
+          "entry": 2475.94,
+          "exit": 2498.97,
+          "reason": "TARGET",
+          "r_multiple": 1.38,
+          "held_bars": 1
+        },
+        {
+          "side": "LONG",
+          "entry": 2473.05,
+          "exit": 2454.4194,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
         },
         {
           "side": "LONG",
-          "entry": 1890.2,
-          "exit": 1876.0922,
+          "entry": 2423.4,
+          "exit": 2394.8034,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 2505.82,
+          "exit": 2527.1148,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 1
         },
         {
           "side": "LONG",
-          "entry": 1862.94,
-          "exit": 1848.7681,
+          "entry": 2716.81,
+          "exit": 2695.5518,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
+        },
+        {
+          "side": "LONG",
+          "entry": 2692.5,
+          "exit": 2669.39,
           "reason": "STOP",
           "r_multiple": -1.0,
           "held_bars": 6
         },
         {
-          "side": "SHORT",
-          "entry": 1917.03,
-          "exit": 1897.43,
+          "side": "LONG",
+          "entry": 2651.76,
+          "exit": 2698.71,
+          "reason": "TARGET",
+          "r_multiple": 1.94,
+          "held_bars": 3
+        },
+        {
+          "side": "LONG",
+          "entry": 2667.79,
+          "exit": 2681.1,
           "reason": "TIME_EXIT",
-          "r_multiple": 1.27,
+          "r_multiple": 0.68,
+          "held_bars": 4
+        },
+        {
+          "side": "SHORT",
+          "entry": 2504.13,
+          "exit": 2503.8,
+          "reason": "TIME_EXIT",
+          "r_multiple": 0.01,
+          "held_bars": 11
+        },
+        {
+          "side": "SHORT",
+          "entry": 2503.8,
+          "exit": 2515.2026,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 2527.57,
+          "exit": 2498.09,
+          "reason": "TARGET",
+          "r_multiple": 1.21,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 2431.4,
+          "exit": 2406.71,
+          "reason": "TARGET",
+          "r_multiple": 1.28,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 2446.73,
+          "exit": 2466.5385,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 2
+        },
+        {
+          "side": "SHORT",
+          "entry": 2466.33,
+          "exit": 2483.9513,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 2493.29,
+          "exit": 2403.95,
+          "reason": "TARGET",
+          "r_multiple": 3.11,
+          "held_bars": 3
+        },
+        {
+          "side": "SHORT",
+          "entry": 2330.47,
+          "exit": 2347.12,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 6
+        },
+        {
+          "side": "LONG",
+          "entry": 2248.94,
+          "exit": 2225.4371,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
+        },
+        {
+          "side": "LONG",
+          "entry": 2235.01,
+          "exit": 2211.2143,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 1822.05,
+          "exit": 1776.4,
+          "reason": "TARGET",
+          "r_multiple": 1.93,
+          "held_bars": 4
+        },
+        {
+          "side": "SHORT",
+          "entry": 1822.9,
+          "exit": 1790.2,
+          "reason": "TARGET",
+          "r_multiple": 1.43,
+          "held_bars": 3
+        },
+        {
+          "side": "SHORT",
+          "entry": 1694.37,
+          "exit": 1624.3031,
+          "reason": "TARGET",
+          "r_multiple": 1.72,
+          "held_bars": 8
+        },
+        {
+          "side": "SHORT",
+          "entry": 1682.51,
+          "exit": 1732.51,
+          "reason": "STOP",
+          "r_multiple": -1.0,
           "held_bars": 7
         },
         {
           "side": "SHORT",
-          "entry": 1915.57,
-          "exit": 1903.08,
+          "entry": 1726.35,
+          "exit": 1687.705,
           "reason": "TARGET",
-          "r_multiple": 1.41,
-          "held_bars": 1
-        },
-        {
-          "side": "SHORT",
-          "entry": 1883.3,
-          "exit": 1889.4001,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 3
-        },
-        {
-          "side": "LONG",
-          "entry": 2454.64,
-          "exit": 2528.58,
-          "reason": "TARGET",
-          "r_multiple": 1.44,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 2449.85,
-          "exit": 2489.67,
-          "reason": "TARGET",
-          "r_multiple": 1.77,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 2416.88,
-          "exit": 2441.1,
-          "reason": "TARGET",
-          "r_multiple": 1.33,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 2419.18,
-          "exit": 2401.4664,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 2414.42,
-          "exit": 2396.9187,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 2390.98,
-          "exit": 2372.5936,
-          "reason": "STOP",
-          "r_multiple": -1.0,
+          "r_multiple": 2.06,
           "held_bars": 2
         },
         {
-          "side": "LONG",
-          "entry": 2403.3,
-          "exit": 2461.52,
-          "reason": "TARGET",
-          "r_multiple": 3.25,
-          "held_bars": 2
-        },
-        {
-          "side": "LONG",
-          "entry": 2462.21,
-          "exit": 2442.6016,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 2438.27,
-          "exit": 2499.74,
-          "reason": "TARGET",
-          "r_multiple": 3.72,
-          "held_bars": 3
-        },
-        {
-          "side": "LONG",
-          "entry": 2477.1,
-          "exit": 2499.74,
-          "reason": "TARGET",
-          "r_multiple": 1.35,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 2474.3,
-          "exit": 2455.602,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 2424.46,
-          "exit": 2395.6871,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
           "side": "SHORT",
-          "entry": 2508.12,
-          "exit": 2528.2262,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 2717.53,
-          "exit": 2695.4572,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 2693.34,
-          "exit": 2669.62,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 6
-        },
-        {
-          "side": "LONG",
-          "entry": 2652.08,
-          "exit": 2699.5,
-          "reason": "TARGET",
-          "r_multiple": 1.93,
-          "held_bars": 3
-        },
-        {
-          "side": "LONG",
-          "entry": 2668.04,
-          "exit": 2681.69,
+          "entry": 1704.1,
+          "exit": 1666.02,
           "reason": "TIME_EXIT",
-          "r_multiple": 0.7,
-          "held_bars": 4
-        },
-        {
-          "side": "SHORT",
-          "entry": 2506.61,
-          "exit": 2500.8,
-          "reason": "TIME_EXIT",
-          "r_multiple": 0.11,
-          "held_bars": 10
-        },
-        {
-          "side": "SHORT",
-          "entry": 2500.8,
-          "exit": 2512.7301,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "SHORT",
-          "entry": 2435.04,
-          "exit": 2409.09,
-          "reason": "TARGET",
-          "r_multiple": 1.34,
-          "held_bars": 1
-        },
-        {
-          "side": "SHORT",
-          "entry": 2449.2,
-          "exit": 2469.1881,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 2
-        },
-        {
-          "side": "SHORT",
-          "entry": 2469.37,
-          "exit": 2487.0945,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "SHORT",
-          "entry": 2494.54,
-          "exit": 2407.07,
-          "reason": "TARGET",
-          "r_multiple": 2.92,
-          "held_bars": 3
-        },
-        {
-          "side": "SHORT",
-          "entry": 2334.05,
-          "exit": 2350.9394,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 6
-        },
-        {
-          "side": "LONG",
-          "entry": 2252.7,
-          "exit": 2229.0615,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "LONG",
-          "entry": 2238.01,
-          "exit": 2214.0999,
-          "reason": "STOP",
-          "r_multiple": -1.0,
-          "held_bars": 1
-        },
-        {
-          "side": "SHORT",
-          "entry": 2128.85,
-          "exit": 2060.0,
-          "reason": "TARGET",
           "r_multiple": 1.21,
+          "held_bars": 8
+        },
+        {
+          "side": "SHORT",
+          "entry": 1666.02,
+          "exit": 1640.01,
+          "reason": "TARGET",
+          "r_multiple": 1.62,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 1442.16,
+          "exit": 1441.87,
+          "reason": "TIME_EXIT",
+          "r_multiple": 0.01,
+          "held_bars": 8
+        },
+        {
+          "side": "SHORT",
+          "entry": 1455.6,
+          "exit": 1458.52,
+          "reason": "TIME_EXIT",
+          "r_multiple": -0.13,
           "held_bars": 4
         },
         {
           "side": "SHORT",
-          "entry": 1823.79,
-          "exit": 1777.45,
-          "reason": "TARGET",
-          "r_multiple": 1.95,
+          "entry": 1458.52,
+          "exit": 1458.63,
+          "reason": "TIME_EXIT",
+          "r_multiple": -0.01,
           "held_bars": 4
+        },
+        {
+          "side": "SHORT",
+          "entry": 1492.41,
+          "exit": 1432.35,
+          "reason": "TARGET",
+          "r_multiple": 4.16,
+          "held_bars": 9
+        },
+        {
+          "side": "SHORT",
+          "entry": 1383.54,
+          "exit": 1325.35,
+          "reason": "TARGET",
+          "r_multiple": 1.22,
+          "held_bars": 9
+        },
+        {
+          "side": "SHORT",
+          "entry": 1487.56,
+          "exit": 1432.35,
+          "reason": "TARGET",
+          "r_multiple": 2.95,
+          "held_bars": 1
+        },
+        {
+          "side": "SHORT",
+          "entry": 1495.4,
+          "exit": 1515.5298,
+          "reason": "STOP",
+          "r_multiple": -1.0,
+          "held_bars": 1
         }
       ],
       "error": null
