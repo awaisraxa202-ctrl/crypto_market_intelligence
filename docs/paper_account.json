@@ -1,26 +1,8 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 6410.926280591384,
+  "cash": 7414.610118678108,
   "positions": {
-    "SOL@4h": {
-      "asset": "SOL",
-      "trade_type": "INTRADAY_4H",
-      "side": "LONG",
-      "qty": 17.050659476315783,
-      "avg_entry": 58.8,
-      "opened": "2026-12-23T01:50:24.275626",
-      "tranches": 1,
-      "last_tranche_notional": 1002.578777207368,
-      "stop_loss": 57.4,
-      "take_profit_1": 60.53,
-      "take_profit_2": 60.53,
-      "risk_distance": 1.3999999999999986,
-      "entry_conviction": 0.75,
-      "expected_hours": 8,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
-    },
     "ETH@4h": {
       "asset": "ETH",
       "trade_type": "INTRADAY_4H",
@@ -7844,13 +7826,26 @@
       "opened": "2026-12-23T19:03:36.259742",
       "closed": "2026-12-23T22:15:42.381393",
       "holding_days": 0
+    },
+    {
+      "asset": "SOL",
+      "trade_type": "INTRADAY_4H",
+      "side": "LONG",
+      "reason": "TIME_EXIT",
+      "successful": false,
+      "profitable": "True",
+      "entry_price": 58.8,
+      "exit_price": 58.982776,
+      "qty": 17.05065948,
+      "tranches": 1,
+      "pnl": 3.12,
+      "return_pct": 0.31,
+      "opened": "2026-12-23T01:50:24.275626",
+      "closed": "2026-12-24T02:02:49.293569",
+      "holding_days": 1
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-25T11:03:29.025729",
-      "equity": 8949.73
-    },
     {
       "ts": "2026-11-25T12:45:57.239888",
       "equity": 8949.97
@@ -9846,6 +9841,10 @@
     {
       "ts": "2026-12-24T01:03:38.062965",
       "equity": 9332.22
+    },
+    {
+      "ts": "2026-12-24T02:02:49.316807",
+      "equity": 9344.89
     }
   ],
   "stats": {
@@ -9861,32 +9860,34 @@
         "avg_holding_days": 10.1
       },
       "INTRADAY_4H": {
-        "closed": 426,
-        "wins": 205,
+        "closed": 427,
+        "wins": 206,
         "losses": 221,
-        "win_rate": 48.1,
+        "win_rate": 48.2,
         "profit_factor": 1.27,
-        "net_pnl": 550.42,
-        "open": 3,
+        "net_pnl": 553.54,
+        "open": 2,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9332.22,
-    "cash": 6410.93,
-    "open_positions": 3,
-    "total_return_pct": -6.68,
-    "closed_trades": 454,
+    "equity": 9344.89,
+    "cash": 7414.61,
+    "open_positions": 2,
+    "total_return_pct": -6.55,
+    "closed_trades": 455,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
-    "wins": 219,
+    "wins": 220,
     "losses": 235,
-    "win_rate": 48.2,
-    "win_rate_basis": "219W/235L from 454 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "win_rate": 48.4,
+    "win_rate_basis": "220W/235L from 455 closed trades (excl. 0 pre-fix + 4 corrupted)",
     "profit_factor": 1.14,
-    "avg_win": 16.55,
+    "avg_win": 16.48,
     "avg_loss": -13.5,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "SOL@4h time-exited after 24h (expected ~8h) (+3.12)"
+    ]
   }
 }
