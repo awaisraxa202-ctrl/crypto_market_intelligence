@@ -1,45 +1,8 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 6899.755767339444,
-  "positions": {
-    "DOGE@4h": {
-      "asset": "DOGE",
-      "trade_type": "INTRADAY_4H",
-      "side": "LONG",
-      "qty": 22246.28477856384,
-      "avg_entry": 0.048534,
-      "opened": "2026-12-27T21:03:29.389556",
-      "tranches": 1,
-      "last_tranche_notional": 1079.7011854428174,
-      "stop_loss": 0.047969,
-      "take_profit_1": 0.0502,
-      "take_profit_2": 0.0502,
-      "risk_distance": 0.000565000000000003,
-      "entry_conviction": 0.35,
-      "expected_hours": 12,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
-    },
-    "BTC@4h": {
-      "asset": "BTC",
-      "trade_type": "INTRADAY_4H",
-      "side": "LONG",
-      "qty": 0.02456159087825209,
-      "avg_entry": 49591.0,
-      "opened": "2026-12-27T23:03:54.478670",
-      "tranches": 1,
-      "last_tranche_notional": 1218.0338532433993,
-      "stop_loss": 49175.710058,
-      "take_profit_1": 50000.0,
-      "take_profit_2": 50000.0,
-      "risk_distance": 415.28994200000307,
-      "entry_conviction": 0.75,
-      "expected_hours": 6,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
-    }
-  },
+  "cash": 9168.355209442467,
+  "positions": {},
   "closed_trades": [
     {
       "asset": "ETH",
@@ -8047,13 +8010,43 @@
       "opened": "2026-12-27T05:03:56.602800",
       "closed": "2026-12-27T22:45:44.839066",
       "holding_days": 0
+    },
+    {
+      "asset": "DOGE",
+      "trade_type": "INTRADAY_4H",
+      "side": "LONG",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 0.048534,
+      "exit_price": 0.047931,
+      "qty": 22246.28477856,
+      "tranches": 1,
+      "pnl": -13.42,
+      "return_pct": -1.24,
+      "opened": "2026-12-27T21:03:29.389556",
+      "closed": "2026-12-27T23:15:39.560323",
+      "holding_days": 0
+    },
+    {
+      "asset": "BTC",
+      "trade_type": "INTRADAY_4H",
+      "side": "LONG",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 49591.0,
+      "exit_price": 49136.36949,
+      "qty": 0.02456159,
+      "tranches": 1,
+      "pnl": -11.17,
+      "return_pct": -0.92,
+      "opened": "2026-12-27T23:03:54.478670",
+      "closed": "2026-12-27T23:15:42.873954",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-11-29T13:03:18.885667",
-      "equity": 9242.49
-    },
     {
       "ts": "2026-11-29T13:30:53.311089",
       "equity": 9276.61
@@ -10049,6 +10042,10 @@
     {
       "ts": "2026-12-27T23:03:54.478685",
       "equity": 9193.94
+    },
+    {
+      "ts": "2026-12-27T23:15:42.898231",
+      "equity": 9168.36
     }
   ],
   "stats": {
@@ -10064,34 +10061,35 @@
         "avg_holding_days": 10.1
       },
       "INTRADAY_4H": {
-        "closed": 439,
+        "closed": 441,
         "wins": 209,
-        "losses": 230,
-        "win_rate": 47.6,
-        "profit_factor": 1.22,
-        "net_pnl": 475.28,
-        "open": 2,
+        "losses": 232,
+        "win_rate": 47.4,
+        "profit_factor": 1.21,
+        "net_pnl": 450.69,
+        "open": 0,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9193.94,
-    "cash": 6899.76,
-    "open_positions": 2,
-    "total_return_pct": -8.06,
-    "closed_trades": 467,
+    "equity": 9168.36,
+    "cash": 9168.36,
+    "open_positions": 0,
+    "total_return_pct": -8.32,
+    "closed_trades": 469,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
     "wins": 223,
-    "losses": 244,
-    "win_rate": 47.8,
-    "win_rate_basis": "223W/244L from 467 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "losses": 246,
+    "win_rate": 47.5,
+    "win_rate_basis": "223W/246L from 469 closed trades (excl. 0 pre-fix + 4 corrupted)",
     "profit_factor": 1.11,
     "avg_win": 16.44,
-    "avg_loss": -13.49,
+    "avg_loss": -13.48,
     "dca_positions": 0,
     "last_events": [
-      "BTC \u26a14h OPENED LONG 0.024562 @ 49591.0000 \u2192 50000 (~6h)"
+      "DOGE@4h stopped out between full runs (-13.42)",
+      "BTC@4h stopped out between full runs (-11.17)"
     ]
   }
 }
