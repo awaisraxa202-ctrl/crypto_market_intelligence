@@ -1,7 +1,7 @@
 {
   "created": "2026-09-10T21:37:39.200648",
   "starting_capital": 10000.0,
-  "cash": 5343.721984760658,
+  "cash": 7515.9958639973,
   "positions": {
     "ETH": {
       "asset": "ETH",
@@ -20,24 +20,6 @@
       "expected_hours": 168,
       "tp1_hit": false
     },
-    "ETH@4h": {
-      "asset": "ETH",
-      "trade_type": "INTRADAY_4H",
-      "side": "LONG",
-      "qty": 0.8192787670655909,
-      "avg_entry": 1534.9,
-      "opened": "2027-01-02T01:03:27.011752",
-      "tranches": 1,
-      "last_tranche_notional": 1257.5109795689755,
-      "stop_loss": 1519.60394,
-      "take_profit_1": 1550.0,
-      "take_profit_2": 1550.0,
-      "risk_distance": 15.296060000000125,
-      "entry_conviction": 0.61,
-      "expected_hours": 11,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
-    },
     "LINK": {
       "asset": "LINK",
       "trade_type": "SWING_DAILY",
@@ -54,24 +36,6 @@
       "entry_conviction": 0.32,
       "expected_hours": 120,
       "tp1_hit": false
-    },
-    "SOL@4h": {
-      "asset": "SOL",
-      "trade_type": "INTRADAY_4H",
-      "side": "LONG",
-      "qty": 16.22536474890324,
-      "avg_entry": 58.14,
-      "opened": "2027-01-02T02:20:20.297972",
-      "tranches": 1,
-      "last_tranche_notional": 943.3427065012343,
-      "stop_loss": 57.526632,
-      "take_profit_1": 60.16,
-      "take_profit_2": 60.16,
-      "risk_distance": 0.6133680000000012,
-      "entry_conviction": 0.59,
-      "expected_hours": 11,
-      "tp1_hit": true,
-      "stop_moved_to_breakeven": false
     }
   },
   "closed_trades": [
@@ -8557,13 +8521,43 @@
       "opened": "2027-01-01T21:54:46.725231",
       "closed": "2027-01-01T23:30:49.859650",
       "holding_days": 0
+    },
+    {
+      "asset": "ETH",
+      "trade_type": "INTRADAY_4H",
+      "side": "LONG",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 1534.9,
+      "exit_price": 1518.388257,
+      "qty": 0.81927877,
+      "tranches": 1,
+      "pnl": -13.53,
+      "return_pct": -1.08,
+      "opened": "2027-01-02T01:03:27.011752",
+      "closed": "2027-01-02T05:30:37.501889",
+      "holding_days": 0
+    },
+    {
+      "asset": "SOL",
+      "trade_type": "INTRADAY_4H",
+      "side": "LONG",
+      "reason": "STOP_LOSS",
+      "successful": false,
+      "profitable": false,
+      "entry_price": 58.14,
+      "exit_price": 57.480611,
+      "qty": 16.22536475,
+      "tranches": 1,
+      "pnl": -10.7,
+      "return_pct": -1.13,
+      "opened": "2027-01-02T02:20:20.297972",
+      "closed": "2027-01-02T05:30:44.126828",
+      "holding_days": 0
     }
   ],
   "equity_curve": [
-    {
-      "ts": "2026-12-05T09:55:39.458620",
-      "equity": 9070.39
-    },
     {
       "ts": "2026-12-05T11:03:22.107569",
       "equity": 9045.6
@@ -10559,6 +10553,10 @@
     {
       "ts": "2027-01-02T05:03:48.652456",
       "equity": 9246.91
+    },
+    {
+      "ts": "2027-01-02T05:30:44.216260",
+      "equity": 9221.89
     }
   ],
   "stats": {
@@ -10574,32 +10572,35 @@
         "avg_holding_days": 10.1
       },
       "INTRADAY_4H": {
-        "closed": 467,
+        "closed": 469,
         "wins": 226,
-        "losses": 241,
-        "win_rate": 48.4,
-        "profit_factor": 1.32,
-        "net_pnl": 715.13,
-        "open": 2,
+        "losses": 243,
+        "win_rate": 48.2,
+        "profit_factor": 1.3,
+        "net_pnl": 690.9,
+        "open": 0,
         "avg_holding_days": 0.1
       }
     },
-    "equity": 9246.91,
-    "cash": 5343.72,
-    "open_positions": 4,
-    "total_return_pct": -7.53,
-    "closed_trades": 495,
+    "equity": 9221.89,
+    "cash": 7516.0,
+    "open_positions": 2,
+    "total_return_pct": -7.78,
+    "closed_trades": 497,
     "excluded_pre_fix": 0,
     "excluded_corrupted": 4,
     "corrupted_trades_pnl": 344.59,
     "wins": 240,
-    "losses": 255,
-    "win_rate": 48.5,
-    "win_rate_basis": "240W/255L from 495 closed trades (excl. 0 pre-fix + 4 corrupted)",
-    "profit_factor": 1.18,
+    "losses": 257,
+    "win_rate": 48.3,
+    "win_rate_basis": "240W/257L from 497 closed trades (excl. 0 pre-fix + 4 corrupted)",
+    "profit_factor": 1.17,
     "avg_win": 16.82,
-    "avg_loss": -13.42,
+    "avg_loss": -13.41,
     "dca_positions": 0,
-    "last_events": []
+    "last_events": [
+      "ETH@4h stopped out between full runs (-13.53)",
+      "SOL@4h stopped out between full runs (-10.70)"
+    ]
   }
 }
